@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <h1>Admin Panel</h1>
+        <a href="/logout"><button>Logout</button></a>
+
+        <h2>Users</h2>
+        <table>
+            <tr>
+                <th>User ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Actions</th>
+            </tr>
+            {% for user in users %}
+            <tr>
+                <td>{{ user.id }}</td>
+                <td>{{ user.name }}</td>
+                <td>{{ user.email }}</td>
+                <td>
+                    <form method="post" action="/admin/user/delete/{{ user.id }}">
+                        <button type="submit">Delete</button>
+                    </form>
+                </td>
+            </tr>
+            {% endfor %}
+        </table>
+
+        <h2>All Predictions</h2>
+        <table>
+            <tr>
+                <th>Prediction ID</th>
+                <th>User</th>
+                <th>Model Type</th>
+                <th>Features</th>
+                <th>Price</th>
+            </tr>
+            {% for p in predictions %}
+            <tr>
+                <td>{{ p.id }}</td>
+                <td>{{ p.user.email }}</td>
+                <td>{{ p.model_type }}</td>
+                <td>{{ p.features }}</td>
+                <td>{{ p.predicted_price }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+</body>
+</html>

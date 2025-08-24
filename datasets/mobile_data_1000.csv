@@ -1,0 +1,1001 @@
+Brand,Display_Size,Camera_MP,Battery_mAh,RAM_GB,Storage_GB,Processor,OS,Estimated_Price
+Vivo,6.2,8,3000,6,64,MediaTek Helio G95,Android,2149.0
+Motorola,6.8,32,6000,4,128,Snapdragon 730G,Android,3856.0
+OnePlus,6.8,24,6000,12,64,Snapdragon 730G,Android,3988.0
+Vivo,7.0,12,5500,8,256,MediaTek Dimensity 1200,Android,3593.0
+Apple,7.0,108,5500,8,32,MediaTek Dimensity 1200,iOS,4452.0
+Samsung,6.5,48,3000,6,64,Snapdragon 720G,Android,2526.0
+Vivo,6.2,12,5000,3,512,MediaTek Dimensity 1200,Android,3328.0
+OnePlus,5.0,20,3000,2,256,MediaTek Helio G95,Android,2237.0
+Realme,6.5,12,3000,8,64,Snapdragon 730G,Android,2276.0
+Realme,5.0,108,4500,8,32,Snapdragon 750G,Android,3824.0
+Motorola,5.0,8,6000,4,512,MediaTek Helio G95,Android,3741.0
+Apple,5.0,108,6000,6,256,Snapdragon 730G,iOS,4671.0
+Xiaomi,7.0,8,3500,12,512,Snapdragon 860,Android,2752.0
+Realme,6.5,20,5000,6,64,Exynos 980,Android,3278.0
+OnePlus,6.5,24,5500,2,128,Snapdragon 730G,Android,3551.0
+Oppo,5.0,64,6000,4,128,Snapdragon 720G,Android,4099.0
+Realme,5.0,24,5500,6,32,Snapdragon 750G,Android,3434.0
+Samsung,5.5,12,3500,2,128,MediaTek Helio G95,Android,2398.0
+Apple,6.5,108,5000,2,512,Apple A14,iOS,4255.0
+Samsung,6.2,12,4000,6,512,Snapdragon 730G,Android,2857.0
+Xiaomi,6.5,64,3500,12,128,MediaTek Dimensity 1200,Android,3153.0
+Motorola,6.8,64,3500,12,512,Snapdragon 750G,Android,3325.0
+Realme,6.2,16,5500,8,64,Apple A13,Android,3474.0
+Motorola,6.2,20,4000,12,512,Snapdragon 730G,Android,3154.0
+Xiaomi,6.7,8,3000,3,256,Snapdragon 720G,Android,2251.0
+Samsung,6.2,108,4000,12,512,Apple A14,Android,4036.0
+Vivo,6.7,20,3500,3,512,Snapdragon 720G,Android,2672.0
+Motorola,6.7,108,5500,12,32,Snapdragon 720G,Android,4518.0
+Vivo,7.0,12,3000,12,512,MediaTek Helio G95,Android,2585.0
+OnePlus,7.0,24,3000,2,128,Apple A13,Android,2287.0
+Samsung,6.5,32,3000,12,512,MediaTek Helio G95,Android,2693.0
+Samsung,6.7,108,5000,2,256,MediaTek Dimensity 1200,Android,4210.0
+Apple,5.5,32,5500,4,32,Apple A14,iOS,3517.0
+Motorola,5.0,8,4500,12,512,MediaTek Dimensity 1200,Android,3192.0
+OnePlus,6.7,32,5500,8,32,Apple A14,Android,3673.0
+OnePlus,6.7,108,3500,2,64,Apple A14,Android,3295.0
+Motorola,5.0,48,4000,2,256,MediaTek Dimensity 1200,Android,2994.0
+Oppo,6.8,24,3000,6,64,Snapdragon 720G,Android,2382.0
+Apple,6.8,48,4000,12,512,MediaTek Helio G95,iOS,3459.0
+Oppo,5.0,20,6000,2,32,Apple A14,Android,3605.0
+Samsung,5.0,48,4500,2,128,Apple A14,Android,3183.0
+Xiaomi,5.5,20,5500,4,64,Snapdragon 860,Android,3399.0
+Motorola,6.7,64,4000,12,512,Apple A13,Android,3521.0
+Realme,5.0,108,3500,3,64,MediaTek Dimensity 1200,Android,3297.0
+Oppo,6.2,64,4000,4,32,Snapdragon 860,Android,3148.0
+Realme,5.0,12,5500,2,256,MediaTek Dimensity 1200,Android,3374.0
+OnePlus,5.0,8,6000,2,512,Exynos 980,Android,3706.0
+Xiaomi,5.5,108,6000,6,256,Snapdragon 720G,Android,4738.0
+Oppo,6.0,8,3500,4,256,Snapdragon 720G,Android,2461.0
+Samsung,6.2,20,4500,8,256,Snapdragon 750G,Android,3156.0
+Oppo,6.8,32,6000,3,256,Snapdragon 750G,Android,3919.0
+Realme,5.0,16,3500,12,32,Snapdragon 720G,Android,2523.0
+Vivo,6.5,8,6000,6,128,Snapdragon 720G,Android,3689.0
+Oppo,6.0,64,5000,2,32,Snapdragon 720G,Android,3572.0
+Apple,6.0,64,4500,6,256,MediaTek Helio G95,iOS,3503.0
+Xiaomi,5.0,48,5500,2,256,Apple A13,Android,3706.0
+Vivo,6.8,16,3500,12,512,MediaTek Dimensity 1200,Android,2872.0
+Xiaomi,6.2,64,3000,12,32,MediaTek Helio G95,Android,2797.0
+Realme,7.0,20,3000,2,64,Apple A13,Android,2198.0
+Realme,6.5,16,4000,8,256,Exynos 980,Android,2851.0
+OnePlus,6.8,20,4500,4,256,Apple A13,Android,3132.0
+Apple,5.5,108,4500,6,256,Apple A14,iOS,3932.0
+Xiaomi,6.0,48,4500,3,512,Apple A13,Android,3460.0
+Motorola,6.0,24,3500,12,64,Snapdragon 750G,Android,2674.0
+Realme,6.5,32,6000,12,512,MediaTek Dimensity 1200,Android,4249.0
+Apple,6.8,24,4500,2,128,Snapdragon 860,iOS,3012.0
+Apple,6.5,32,6000,12,64,Apple A14,iOS,4016.0
+Motorola,6.5,16,3500,3,32,Apple A14,Android,2418.0
+Xiaomi,5.0,108,4000,2,512,Exynos 980,Android,3738.0
+Vivo,5.5,48,6000,3,64,Apple A14,Android,3923.0
+Apple,6.7,16,4000,3,64,Apple A13,iOS,2700.0
+Apple,6.8,24,5000,12,128,MediaTek Helio G95,iOS,3496.0
+OnePlus,6.8,108,4500,2,512,Snapdragon 730G,Android,4035.0
+Apple,5.5,16,5000,4,32,Apple A14,iOS,3094.0
+Xiaomi,7.0,24,3500,3,32,Snapdragon 750G,Android,2547.0
+Realme,5.0,8,6000,12,512,Apple A14,Android,3923.0
+Realme,5.0,32,3000,4,256,Snapdragon 730G,Android,2343.0
+Apple,5.0,16,4500,2,64,Snapdragon 750G,iOS,2841.0
+Oppo,7.0,20,4500,8,64,Snapdragon 730G,Android,3079.0
+Motorola,6.5,12,5500,12,512,Apple A14,Android,3784.0
+Xiaomi,5.0,24,6000,8,256,Snapdragon 860,Android,3844.0
+OnePlus,6.0,32,6000,12,32,Snapdragon 720G,Android,4015.0
+Motorola,5.5,24,3500,2,32,Snapdragon 730G,Android,2371.0
+Oppo,6.5,20,6000,2,128,Apple A14,Android,3688.0
+Vivo,6.8,16,3000,2,128,MediaTek Dimensity 1200,Android,2210.0
+Vivo,6.0,8,4000,2,128,Snapdragon 860,Android,2553.0
+Motorola,6.0,16,5000,6,256,Snapdragon 720G,Android,3337.0
+Xiaomi,5.5,20,5500,12,512,Snapdragon 860,Android,3781.0
+Apple,6.5,108,3500,8,512,Exynos 980,iOS,3664.0
+OnePlus,5.5,32,4500,6,64,Snapdragon 730G,Android,3115.0
+Vivo,6.0,48,5500,2,512,Snapdragon 860,Android,3941.0
+Oppo,6.7,8,3000,12,128,Snapdragon 730G,Android,2291.0
+Samsung,6.0,64,4000,6,32,Apple A13,Android,3131.0
+Oppo,5.5,20,4500,8,512,MediaTek Dimensity 1200,Android,3246.0
+Apple,6.7,24,6000,3,128,Snapdragon 730G,iOS,3847.0
+Realme,6.0,20,3500,6,256,Exynos 980,Android,2621.0
+Samsung,6.0,64,5500,2,512,Apple A13,Android,4062.0
+Vivo,6.5,12,4000,12,128,MediaTek Helio G95,Android,2803.0
+Xiaomi,5.0,64,6000,8,32,Snapdragon 730G,Android,4144.0
+Motorola,6.0,108,4500,12,32,Apple A14,Android,3998.0
+Motorola,5.0,20,5000,2,512,Snapdragon 860,Android,3304.0
+Apple,7.0,64,4000,12,64,Apple A14,iOS,3344.0
+Apple,6.8,48,4000,12,32,Snapdragon 720G,iOS,3181.0
+Realme,7.0,48,4500,2,32,Apple A13,Android,3236.0
+Realme,5.0,108,3000,8,128,Apple A13,Android,3112.0
+Apple,6.2,8,5500,2,64,Snapdragon 730G,iOS,3272.0
+OnePlus,6.5,12,5000,8,256,MediaTek Dimensity 1200,Android,3285.0
+Oppo,6.5,48,3500,8,32,Snapdragon 860,Android,2832.0
+Realme,6.2,24,3500,2,512,MediaTek Helio G95,Android,2662.0
+Oppo,5.0,64,4000,3,32,Exynos 980,Android,3038.0
+OnePlus,6.0,16,5500,4,128,MediaTek Helio G95,Android,3455.0
+Realme,6.7,8,3500,3,32,Snapdragon 860,Android,2342.0
+Realme,6.5,32,3500,3,32,Apple A13,Android,2600.0
+Oppo,6.7,32,3000,4,256,Snapdragon 750G,Android,2477.0
+Apple,6.5,64,4500,8,256,Snapdragon 730G,iOS,3634.0
+Realme,6.5,32,5000,2,512,MediaTek Dimensity 1200,Android,3531.0
+OnePlus,5.0,16,4000,8,32,Snapdragon 730G,Android,2665.0
+Vivo,6.0,20,5500,12,128,Snapdragon 860,Android,3624.0
+Apple,5.5,8,3500,4,256,Exynos 980,iOS,2410.0
+Oppo,6.8,108,4500,4,32,Exynos 980,Android,3883.0
+Oppo,6.8,8,4000,8,256,Exynos 980,Android,2791.0
+Apple,6.5,32,6000,12,64,MediaTek Helio G95,iOS,3985.0
+OnePlus,5.0,48,4000,3,256,MediaTek Dimensity 1200,Android,3013.0
+Realme,5.0,12,5500,6,512,Snapdragon 720G,Android,3615.0
+Vivo,6.5,20,4000,2,512,Snapdragon 750G,Android,2928.0
+Oppo,5.0,8,4500,4,512,Apple A14,Android,2973.0
+Vivo,6.0,8,3500,4,256,Snapdragon 730G,Android,2429.0
+OnePlus,6.7,12,5000,3,128,Snapdragon 720G,Android,3143.0
+Samsung,6.8,8,5000,8,64,Apple A14,Android,3210.0
+Vivo,5.5,64,3000,8,32,MediaTek Dimensity 1200,Android,2659.0
+Vivo,6.5,24,4000,12,128,Apple A14,Android,3004.0
+Apple,6.5,108,5500,8,32,Snapdragon 860,iOS,4446.0
+Xiaomi,6.8,48,5500,6,128,MediaTek Helio G95,Android,3819.0
+Xiaomi,6.0,20,3000,8,512,Snapdragon 720G,Android,2491.0
+OnePlus,6.8,108,5000,12,64,Snapdragon 720G,Android,4247.0
+Xiaomi,6.8,64,4500,2,512,Apple A13,Android,3630.0
+Samsung,5.5,16,3500,6,512,MediaTek Helio G95,Android,2659.0
+Apple,5.5,8,3500,2,128,Snapdragon 860,iOS,2355.0
+Realme,6.0,32,6000,8,32,Snapdragon 750G,Android,3932.0
+Vivo,6.5,20,6000,12,128,MediaTek Helio G95,Android,3920.0
+Oppo,6.8,12,5000,12,128,Snapdragon 720G,Android,3386.0
+Apple,6.8,24,5500,2,256,Apple A14,iOS,3589.0
+Vivo,5.0,64,5000,12,256,Apple A14,Android,3817.0
+Realme,6.2,12,3500,2,128,MediaTek Helio G95,Android,2374.0
+Oppo,6.7,24,3500,12,128,Apple A14,Android,2690.0
+Apple,7.0,16,5500,4,256,Snapdragon 720G,iOS,3534.0
+Samsung,6.7,16,5500,4,64,Apple A13,Android,3464.0
+Xiaomi,6.2,12,3000,4,128,Snapdragon 860,Android,2137.0
+OnePlus,6.0,64,3000,3,64,MediaTek Dimensity 1200,Android,2603.0
+Oppo,5.0,108,5500,2,128,Exynos 980,Android,4266.0
+Vivo,7.0,32,3500,4,256,MediaTek Dimensity 1200,Android,2757.0
+Vivo,6.7,12,4500,6,64,Snapdragon 860,Android,2920.0
+Realme,6.0,16,3500,4,64,MediaTek Dimensity 1200,Android,2441.0
+OnePlus,6.8,20,5500,6,256,Snapdragon 730G,Android,3613.0
+OnePlus,6.2,108,4500,4,512,Apple A13,Android,4064.0
+OnePlus,6.7,12,5000,6,512,Snapdragon 720G,Android,3461.0
+Xiaomi,6.2,12,3000,4,256,Snapdragon 720G,Android,2224.0
+Apple,6.7,20,5000,8,512,Snapdragon 730G,iOS,3599.0
+Vivo,6.8,12,5500,3,32,Snapdragon 730G,Android,3436.0
+Realme,6.7,48,4500,3,128,Snapdragon 860,Android,3310.0
+Xiaomi,6.2,12,6000,3,512,MediaTek Helio G95,Android,3848.0
+Apple,7.0,8,3500,3,128,Snapdragon 750G,iOS,2392.0
+Apple,6.7,64,4000,8,256,Apple A14,iOS,3355.0
+Apple,5.0,108,5000,2,64,Snapdragon 750G,iOS,3998.0
+Samsung,6.8,32,5500,2,512,MediaTek Dimensity 1200,Android,3793.0
+Samsung,6.0,12,6000,3,256,Apple A14,Android,3741.0
+Apple,6.7,12,4000,8,512,MediaTek Helio G95,iOS,2987.0
+Realme,5.5,24,3500,2,64,Apple A14,Android,2412.0
+OnePlus,6.2,16,5500,8,32,Apple A14,Android,3506.0
+Realme,6.7,64,3500,3,512,Snapdragon 860,Android,3118.0
+Oppo,6.0,12,6000,3,128,Snapdragon 720G,Android,3598.0
+Xiaomi,6.2,8,3000,2,32,Snapdragon 860,Android,1999.0
+Vivo,6.8,8,5500,2,512,Snapdragon 720G,Android,3558.0
+Realme,5.5,32,4000,6,32,Snapdragon 730G,Android,2839.0
+OnePlus,6.2,32,3000,6,512,MediaTek Dimensity 1200,Android,2618.0
+OnePlus,6.7,12,4500,2,64,Apple A14,Android,2919.0
+Xiaomi,5.0,32,4000,6,128,Snapdragon 750G,Android,2815.0
+Vivo,5.5,108,6000,2,512,Snapdragon 860,Android,4783.0
+Apple,6.0,8,3500,8,128,Apple A14,iOS,2477.0
+Apple,5.5,12,3500,2,256,Snapdragon 730G,iOS,2451.0
+Xiaomi,6.8,48,4500,3,256,MediaTek Helio G95,Android,3402.0
+Oppo,7.0,8,6000,6,64,Snapdragon 750G,Android,3709.0
+Oppo,7.0,64,3000,8,256,Snapdragon 730G,Android,2834.0
+Oppo,6.8,64,6000,8,256,MediaTek Dimensity 1200,Android,4340.0
+Samsung,6.7,108,5500,6,32,Exynos 980,Android,4422.0
+Vivo,6.0,12,3000,3,32,MediaTek Helio G95,Android,2134.0
+Oppo,7.0,32,4000,2,32,Apple A13,Android,2836.0
+Vivo,5.5,12,4000,6,64,Snapdragon 860,Android,2685.0
+Motorola,7.0,16,3000,12,64,Snapdragon 860,Android,2368.0
+OnePlus,7.0,24,3000,12,256,MediaTek Dimensity 1200,Android,2509.0
+Motorola,7.0,64,3500,12,128,Exynos 980,Android,3137.0
+Realme,6.2,12,6000,4,256,Snapdragon 720G,Android,3727.0
+Xiaomi,6.7,20,4000,12,256,Exynos 980,Android,3013.0
+OnePlus,5.5,16,4000,12,32,MediaTek Dimensity 1200,Android,2831.0
+Motorola,5.5,64,5500,2,64,Apple A13,Android,3799.0
+Realme,6.5,16,3000,2,256,Exynos 980,Android,2248.0
+Samsung,6.7,108,3500,4,512,Snapdragon 750G,Android,3622.0
+Xiaomi,5.0,16,6000,4,64,Snapdragon 720G,Android,3599.0
+Apple,6.7,24,3500,12,256,Apple A13,iOS,2815.0
+Oppo,6.2,24,3000,12,32,MediaTek Dimensity 1200,Android,2402.0
+Xiaomi,6.8,8,3000,12,512,Apple A14,Android,2524.0
+Realme,6.2,12,3500,6,512,Snapdragon 720G,Android,2677.0
+Vivo,6.0,24,5500,4,256,Snapdragon 730G,Android,3569.0
+OnePlus,5.5,24,6000,2,256,Apple A13,Android,3744.0
+Motorola,6.0,8,4500,12,64,Apple A14,Android,2985.0
+Samsung,5.5,32,3500,6,64,Apple A14,Android,2558.0
+Apple,5.0,32,5000,4,64,MediaTek Helio G95,iOS,3308.0
+Samsung,6.7,32,6000,3,64,Snapdragon 860,Android,3813.0
+Realme,6.8,24,5000,4,64,Snapdragon 860,Android,3311.0
+Vivo,6.2,16,3000,2,128,Snapdragon 720G,Android,2142.0
+Realme,6.5,32,6000,8,32,Snapdragon 720G,Android,3952.0
+Apple,6.5,48,6000,3,64,Snapdragon 860,iOS,3960.0
+Oppo,6.0,8,3000,3,256,Snapdragon 720G,Android,2145.0
+OnePlus,6.8,20,3000,8,256,Snapdragon 750G,Android,2414.0
+Oppo,6.5,16,3500,3,256,Snapdragon 720G,Android,2545.0
+Vivo,6.5,8,5000,4,128,Apple A13,Android,3116.0
+Motorola,5.5,32,4500,2,256,Apple A13,Android,3144.0
+Xiaomi,6.2,32,3000,8,64,Apple A14,Android,2402.0
+Vivo,5.5,20,5500,3,64,MediaTek Helio G95,Android,3386.0
+Samsung,5.5,12,5500,2,256,Apple A14,Android,3373.0
+Oppo,5.5,48,3500,6,128,Snapdragon 720G,Android,2750.0
+Realme,6.2,20,4500,6,64,MediaTek Helio G95,Android,2984.0
+Motorola,6.8,8,3000,8,64,MediaTek Helio G95,Android,2258.0
+Vivo,6.7,32,4000,6,256,Exynos 980,Android,2957.0
+Vivo,6.5,16,3000,2,128,Snapdragon 720G,Android,2163.0
+Vivo,6.8,48,3000,3,64,MediaTek Dimensity 1200,Android,2549.0
+Vivo,5.5,48,6000,6,256,MediaTek Dimensity 1200,Android,4148.0
+Realme,5.0,108,5000,12,512,Snapdragon 860,Android,4395.0
+Xiaomi,6.7,48,4500,12,128,MediaTek Helio G95,Android,3433.0
+Xiaomi,5.0,108,4500,6,32,Snapdragon 860,Android,3794.0
+Samsung,7.0,48,6000,12,64,Snapdragon 860,Android,4160.0
+Vivo,6.5,8,4500,2,512,Apple A13,Android,3073.0
+Motorola,6.2,108,5500,12,512,Exynos 980,Android,4771.0
+Vivo,6.2,64,3500,8,128,Apple A13,Android,2979.0
+Realme,6.7,32,3500,8,128,Exynos 980,Android,2680.0
+Oppo,6.8,48,5000,2,256,Apple A14,Android,3580.0
+Motorola,6.0,64,4500,12,128,Snapdragon 720G,Android,3628.0
+Samsung,5.5,64,3500,8,512,Snapdragon 750G,Android,3140.0
+Vivo,6.5,64,4000,6,32,Snapdragon 750G,Android,3177.0
+Apple,7.0,32,5000,6,512,Snapdragon 750G,iOS,3669.0
+OnePlus,6.7,16,4500,4,64,Snapdragon 860,Android,2974.0
+Apple,6.2,32,6000,6,32,Snapdragon 730G,iOS,3890.0
+OnePlus,7.0,12,5500,2,32,MediaTek Dimensity 1200,Android,3425.0
+Oppo,5.5,20,3500,3,32,MediaTek Dimensity 1200,Android,2408.0
+Realme,5.5,16,6000,12,128,Snapdragon 860,Android,3879.0
+Apple,5.5,12,3500,6,512,Snapdragon 730G,iOS,2579.0
+Vivo,7.0,32,5500,8,512,Snapdragon 730G,Android,3949.0
+Motorola,6.7,64,3500,8,256,MediaTek Helio G95,Android,3088.0
+Vivo,6.2,24,4500,2,128,MediaTek Dimensity 1200,Android,2969.0
+Realme,6.5,32,3500,4,256,Exynos 980,Android,2705.0
+Oppo,6.0,32,4000,8,256,Snapdragon 750G,Android,2994.0
+Xiaomi,6.0,12,3000,3,128,Snapdragon 720G,Android,2150.0
+Oppo,6.0,20,6000,8,64,Snapdragon 720G,Android,3773.0
+Xiaomi,6.2,20,4500,8,256,Snapdragon 750G,Android,3183.0
+Vivo,6.2,32,4000,8,512,Exynos 980,Android,3186.0
+Xiaomi,7.0,8,5500,8,512,Snapdragon 750G,Android,3741.0
+Xiaomi,6.8,8,5000,8,512,Exynos 980,Android,3440.0
+Xiaomi,6.0,108,4500,12,64,Exynos 980,Android,3971.0
+OnePlus,6.0,64,6000,4,32,Snapdragon 860,Android,4159.0
+Motorola,6.8,16,3500,2,32,Snapdragon 860,Android,2423.0
+Oppo,5.0,8,6000,12,512,Apple A14,Android,3919.0
+Oppo,6.5,24,4000,6,512,Snapdragon 730G,Android,2991.0
+Apple,7.0,108,4500,12,32,MediaTek Helio G95,iOS,4007.0
+Xiaomi,7.0,64,6000,12,128,Snapdragon 750G,Android,4354.0
+Xiaomi,5.0,24,3000,4,64,Exynos 980,Android,2192.0
+Samsung,6.0,48,6000,2,128,Snapdragon 750G,Android,3991.0
+Motorola,6.7,48,6000,6,64,Apple A13,Android,4111.0
+Realme,6.2,20,3000,12,32,Snapdragon 720G,Android,2376.0
+OnePlus,6.0,108,4500,6,128,Snapdragon 720G,Android,3961.0
+Realme,6.5,8,3500,4,512,Snapdragon 750G,Android,2609.0
+Motorola,5.5,12,3500,6,128,Snapdragon 720G,Android,2461.0
+Realme,6.2,108,4000,12,64,Snapdragon 730G,Android,3799.0
+Realme,6.7,24,6000,6,512,Snapdragon 750G,Android,4049.0
+Xiaomi,6.2,20,4500,4,256,Snapdragon 720G,Android,3074.0
+Realme,5.5,48,3000,2,256,Snapdragon 720G,Android,2513.0
+Vivo,7.0,108,4500,4,128,Exynos 980,Android,3944.0
+Motorola,6.8,64,6000,8,128,Apple A14,Android,4328.0
+Oppo,6.7,32,5500,12,128,Snapdragon 860,Android,3781.0
+Apple,7.0,64,6000,2,32,Snapdragon 730G,iOS,4125.0
+Realme,6.0,24,3500,6,64,Apple A13,Android,2549.0
+Apple,6.0,12,3500,3,64,Apple A13,iOS,2374.0
+Realme,5.5,16,6000,12,128,Apple A14,Android,3875.0
+Xiaomi,6.8,20,5500,6,512,Snapdragon 720G,Android,3788.0
+Realme,5.5,32,6000,6,32,Snapdragon 750G,Android,3797.0
+Xiaomi,6.8,16,6000,8,32,Snapdragon 730G,Android,3759.0
+Samsung,5.0,32,5500,12,128,Exynos 980,Android,3687.0
+Oppo,6.8,48,4000,8,32,Snapdragon 750G,Android,3125.0
+Apple,6.5,48,3500,6,32,Snapdragon 860,iOS,2841.0
+Samsung,6.2,108,6000,6,32,Snapdragon 730G,Android,4635.0
+Realme,6.8,48,5000,4,64,Snapdragon 860,Android,3502.0
+Motorola,6.2,16,4000,3,32,Snapdragon 750G,Android,2695.0
+Motorola,6.5,48,6000,3,256,MediaTek Dimensity 1200,Android,4053.0
+Realme,6.7,64,5000,8,512,Snapdragon 860,Android,4006.0
+Realme,6.8,108,5000,8,512,Snapdragon 860,Android,4472.0
+Samsung,6.8,24,5000,3,512,Apple A13,Android,3464.0
+Motorola,5.5,20,3500,12,512,Snapdragon 750G,Android,2782.0
+Xiaomi,6.2,32,4000,4,128,MediaTek Dimensity 1200,Android,2919.0
+Vivo,5.0,16,6000,3,512,MediaTek Helio G95,Android,3776.0
+OnePlus,6.2,24,3500,4,32,Snapdragon 860,Android,2491.0
+Vivo,6.0,32,4500,3,512,Snapdragon 750G,Android,3291.0
+OnePlus,6.2,108,6000,2,32,Snapdragon 730G,Android,4525.0
+Xiaomi,7.0,20,4500,4,128,Apple A14,Android,3048.0
+Xiaomi,5.0,8,4000,3,128,Exynos 980,Android,2547.0
+Vivo,6.2,16,6000,6,128,Snapdragon 750G,Android,3712.0
+Motorola,6.0,108,3000,4,256,Snapdragon 750G,Android,3140.0
+Samsung,6.0,12,4000,3,32,Apple A13,Android,2582.0
+Apple,6.0,20,4500,4,512,Snapdragon 720G,iOS,3165.0
+Xiaomi,7.0,16,4000,6,64,Snapdragon 730G,Android,2763.0
+Vivo,6.2,8,3500,3,256,MediaTek Helio G95,Android,2468.0
+Samsung,5.0,24,6000,4,128,Snapdragon 720G,Android,3753.0
+Apple,6.8,12,6000,8,32,Exynos 980,iOS,3732.0
+OnePlus,6.7,20,4500,6,128,Exynos 980,Android,3074.0
+Samsung,5.5,64,5000,6,128,Snapdragon 860,Android,3675.0
+Samsung,6.7,20,4500,12,128,Apple A13,Android,3188.0
+Vivo,7.0,20,6000,3,512,Snapdragon 730G,Android,3982.0
+Samsung,5.5,32,3000,2,64,Snapdragon 720G,Android,2281.0
+Xiaomi,5.5,108,3000,6,32,Exynos 980,Android,3075.0
+Realme,5.5,16,5500,2,128,MediaTek Helio G95,Android,3401.0
+Apple,6.5,64,3000,6,128,MediaTek Helio G95,iOS,2794.0
+OnePlus,6.7,64,4000,2,512,Apple A13,Android,3332.0
+Apple,6.7,16,5000,12,128,Exynos 980,iOS,3383.0
+OnePlus,7.0,24,6000,8,64,Apple A13,Android,3909.0
+Vivo,6.5,12,6000,4,128,Snapdragon 730G,Android,3669.0
+Apple,5.5,16,4500,12,64,Snapdragon 730G,iOS,3027.0
+Realme,6.2,64,3000,4,128,Snapdragon 750G,Android,2645.0
+Oppo,5.0,64,5500,4,64,Snapdragon 720G,Android,3864.0
+Realme,5.5,32,5000,12,32,Exynos 980,Android,3441.0
+Motorola,5.0,64,5500,2,32,Snapdragon 860,Android,3823.0
+Vivo,6.7,32,6000,12,128,Snapdragon 860,Android,4102.0
+Motorola,6.8,12,3000,6,128,MediaTek Helio G95,Android,2268.0
+Apple,6.8,64,5000,3,256,Snapdragon 720G,iOS,3760.0
+Apple,6.0,32,6000,2,32,Snapdragon 720G,iOS,3813.0
+OnePlus,6.2,8,5000,4,512,Snapdragon 730G,Android,3349.0
+Oppo,5.5,8,4000,12,128,Snapdragon 720G,Android,2766.0
+Motorola,6.2,12,5000,6,512,Apple A14,Android,3429.0
+Apple,5.5,24,3500,3,512,MediaTek Dimensity 1200,iOS,2657.0
+OnePlus,6.2,64,3000,4,128,MediaTek Helio G95,Android,2676.0
+Realme,6.0,32,4000,3,64,Snapdragon 730G,Android,2796.0
+Oppo,5.0,20,5000,2,512,Apple A13,Android,3367.0
+Motorola,6.8,108,6000,8,256,Apple A14,Android,4760.0
+Oppo,6.7,24,5500,8,256,Apple A13,Android,3734.0
+Oppo,6.5,8,3000,8,512,MediaTek Dimensity 1200,Android,2455.0
+Apple,6.5,8,4500,8,32,Apple A13,iOS,2948.0
+Realme,6.0,16,5500,2,32,Snapdragon 860,Android,3377.0
+Motorola,6.7,32,6000,8,32,Snapdragon 730G,Android,3937.0
+Oppo,6.7,8,5000,2,32,MediaTek Dimensity 1200,Android,3098.0
+Apple,5.5,20,3000,2,64,Snapdragon 720G,iOS,2117.0
+OnePlus,6.7,108,4000,12,256,Exynos 980,Android,3882.0
+Samsung,6.5,108,3000,3,256,MediaTek Dimensity 1200,Android,3164.0
+OnePlus,7.0,24,4000,4,32,Apple A14,Android,2794.0
+OnePlus,6.5,64,5000,12,64,Apple A13,Android,3827.0
+Vivo,6.5,16,3000,3,128,MediaTek Dimensity 1200,Android,2209.0
+OnePlus,6.7,8,4000,8,64,Snapdragon 720G,Android,2723.0
+Samsung,7.0,32,3000,6,32,Snapdragon 720G,Android,2447.0
+Motorola,7.0,16,5000,8,32,Snapdragon 750G,Android,3255.0
+Motorola,6.8,24,6000,8,256,Snapdragon 730G,Android,3974.0
+Motorola,5.5,24,3000,4,256,Snapdragon 720G,Android,2347.0
+Motorola,6.8,64,4000,8,64,Snapdragon 730G,Android,3223.0
+OnePlus,6.0,20,6000,2,128,MediaTek Dimensity 1200,Android,3732.0
+Xiaomi,6.0,32,4000,2,32,MediaTek Helio G95,Android,2815.0
+Oppo,6.0,20,3500,8,256,Snapdragon 730G,Android,2589.0
+Xiaomi,5.0,48,3500,3,32,MediaTek Dimensity 1200,Android,2634.0
+Xiaomi,6.5,108,6000,12,512,MediaTek Helio G95,Android,5042.0
+Xiaomi,6.7,16,4000,4,256,Snapdragon 750G,Android,2759.0
+Vivo,6.2,16,4500,2,256,MediaTek Helio G95,Android,2970.0
+Vivo,7.0,12,3500,3,64,Snapdragon 860,Android,2391.0
+Motorola,5.0,64,4000,6,256,Snapdragon 730G,Android,3201.0
+Apple,6.7,16,6000,3,32,MediaTek Dimensity 1200,iOS,3715.0
+Vivo,7.0,12,4000,6,128,Snapdragon 750G,Android,2720.0
+Samsung,7.0,64,6000,2,64,Snapdragon 720G,Android,4204.0
+Apple,6.7,12,3500,6,64,Snapdragon 720G,iOS,2423.0
+Apple,5.5,24,6000,3,512,MediaTek Dimensity 1200,iOS,3894.0
+OnePlus,6.5,8,3500,4,128,MediaTek Helio G95,Android,2388.0
+Samsung,6.5,108,4500,12,64,MediaTek Helio G95,Android,4002.0
+OnePlus,7.0,24,5500,6,512,Exynos 980,Android,3859.0
+Motorola,6.8,64,6000,12,32,Snapdragon 730G,Android,4360.0
+Vivo,6.2,20,3000,2,32,Snapdragon 730G,Android,2123.0
+OnePlus,6.5,20,5000,6,256,Exynos 980,Android,3382.0
+Xiaomi,6.2,64,5000,2,512,Snapdragon 730G,Android,3877.0
+Motorola,5.0,20,3500,3,512,Snapdragon 720G,Android,2652.0
+Samsung,7.0,24,3000,6,128,MediaTek Helio G95,Android,2337.0
+Xiaomi,5.5,16,4500,12,256,Snapdragon 730G,Android,3202.0
+Apple,6.5,12,4000,12,64,MediaTek Helio G95,iOS,2838.0
+Samsung,6.5,12,3500,12,32,MediaTek Helio G95,Android,2551.0
+OnePlus,6.8,24,3000,6,256,Snapdragon 750G,Android,2466.0
+Oppo,5.5,48,3000,12,512,Snapdragon 720G,Android,2874.0
+Realme,6.7,8,3500,4,256,Snapdragon 730G,Android,2428.0
+Oppo,6.0,12,5500,12,64,Snapdragon 730G,Android,3499.0
+Realme,6.0,12,3500,3,128,Exynos 980,Android,2387.0
+Motorola,5.5,108,4000,6,256,Snapdragon 860,Android,3720.0
+Oppo,6.0,8,4500,2,64,Snapdragon 720G,Android,2753.0
+Samsung,6.7,12,4000,8,128,Snapdragon 750G,Android,2787.0
+Vivo,7.0,20,5000,8,32,Snapdragon 860,Android,3294.0
+Vivo,5.5,48,4500,4,32,Snapdragon 750G,Android,3221.0
+Apple,5.0,20,3000,4,64,Snapdragon 860,iOS,2175.0
+Realme,6.0,8,6000,3,128,Exynos 980,Android,3584.0
+Realme,6.2,8,5000,6,256,Snapdragon 860,Android,3214.0
+OnePlus,6.0,48,5000,4,32,Snapdragon 860,Android,3492.0
+Xiaomi,6.5,16,6000,4,128,Exynos 980,Android,3748.0
+Realme,5.0,108,5500,4,64,Snapdragon 730G,Android,4296.0
+OnePlus,6.8,20,5500,3,512,Exynos 980,Android,3658.0
+Samsung,5.0,20,3500,3,32,Apple A13,Android,2392.0
+Oppo,6.5,48,3500,2,256,Exynos 980,Android,2843.0
+Samsung,7.0,64,5000,12,128,MediaTek Helio G95,Android,3896.0
+Samsung,6.8,108,4000,3,32,Apple A14,Android,3636.0
+OnePlus,6.5,108,4000,8,512,Snapdragon 860,Android,3920.0
+Realme,6.0,32,4500,4,32,MediaTek Helio G95,Android,3061.0
+OnePlus,6.2,108,4500,3,128,Exynos 980,Android,3912.0
+Realme,6.5,8,6000,2,64,Exynos 980,Android,3544.0
+Xiaomi,6.7,20,3500,2,256,Snapdragon 720G,Android,2573.0
+Motorola,6.5,48,3000,6,128,Snapdragon 750G,Android,2595.0
+Realme,6.8,20,4000,4,128,Exynos 980,Android,2832.0
+Xiaomi,5.5,16,3000,4,512,Exynos 980,Android,2395.0
+Vivo,6.8,48,4500,2,32,Snapdragon 860,Android,3275.0
+Realme,5.0,20,4500,8,64,MediaTek Helio G95,Android,3010.0
+Apple,6.8,24,6000,8,64,Snapdragon 720G,iOS,3831.0
+OnePlus,5.5,20,5000,2,128,Apple A13,Android,3190.0
+Apple,6.0,32,4000,4,256,Snapdragon 720G,iOS,2905.0
+Xiaomi,6.0,32,6000,2,32,MediaTek Dimensity 1200,Android,3736.0
+Xiaomi,5.0,48,5000,12,512,Snapdragon 860,Android,3835.0
+OnePlus,6.7,48,3000,8,128,MediaTek Dimensity 1200,Android,2677.0
+Oppo,6.0,20,3500,6,128,Apple A14,Android,2561.0
+Samsung,6.7,64,3000,8,128,Snapdragon 860,Android,2821.0
+Samsung,6.7,8,6000,4,64,Apple A13,Android,3673.0
+Motorola,5.5,24,4000,12,128,Snapdragon 860,Android,2883.0
+Realme,5.0,12,6000,4,32,Apple A13,Android,3592.0
+Vivo,6.0,48,3500,8,64,Snapdragon 750G,Android,2855.0
+Apple,5.5,32,4500,12,32,Snapdragon 730G,iOS,3186.0
+Motorola,5.5,64,4000,2,32,Snapdragon 860,Android,3090.0
+Motorola,6.0,48,3000,12,32,Snapdragon 750G,Android,2597.0
+Motorola,6.5,32,3000,12,128,Snapdragon 720G,Android,2515.0
+Vivo,6.2,16,3500,12,256,Exynos 980,Android,2644.0
+Vivo,6.8,8,4500,12,32,Snapdragon 730G,Android,3058.0
+Realme,6.0,48,4000,2,64,Apple A14,Android,2904.0
+Xiaomi,6.5,24,5500,3,32,Exynos 980,Android,3467.0
+Xiaomi,5.0,108,3500,4,32,Snapdragon 720G,Android,3239.0
+Realme,7.0,108,6000,3,128,MediaTek Dimensity 1200,Android,4671.0
+Oppo,6.5,12,5500,12,128,Snapdragon 860,Android,3549.0
+Oppo,7.0,24,4500,12,512,Snapdragon 730G,Android,3483.0
+Xiaomi,6.5,8,3000,2,128,Snapdragon 730G,Android,2065.0
+Samsung,6.5,48,6000,6,32,MediaTek Dimensity 1200,Android,3991.0
+Xiaomi,5.0,32,6000,2,64,Snapdragon 750G,Android,3771.0
+Realme,6.7,108,4000,4,256,Exynos 980,Android,3703.0
+Oppo,6.7,16,4500,2,64,Apple A13,Android,2883.0
+Oppo,6.8,108,4000,6,32,Exynos 980,Android,3678.0
+OnePlus,6.7,32,5000,3,512,Snapdragon 860,Android,3551.0
+Oppo,6.7,12,3000,8,128,Exynos 980,Android,2235.0
+Oppo,7.0,12,5000,8,512,Snapdragon 720G,Android,3523.0
+Motorola,7.0,108,4500,4,256,Snapdragon 730G,Android,3965.0
+Realme,7.0,8,4500,2,512,Apple A13,Android,3088.0
+Realme,6.2,32,5500,3,512,Exynos 980,Android,3755.0
+Apple,5.0,16,6000,6,512,Snapdragon 750G,iOS,3931.0
+Apple,6.7,20,5000,12,256,Snapdragon 720G,iOS,3540.0
+Oppo,6.7,20,5500,8,512,Apple A13,Android,3837.0
+Samsung,5.5,16,6000,3,32,Apple A14,Android,3581.0
+OnePlus,6.2,12,4000,12,256,MediaTek Dimensity 1200,Android,2902.0
+OnePlus,6.2,8,5000,3,64,MediaTek Helio G95,Android,3092.0
+Oppo,5.5,64,5000,8,128,Snapdragon 750G,Android,3702.0
+Oppo,6.2,20,5000,8,512,MediaTek Helio G95,Android,3531.0
+Motorola,6.0,8,3000,2,512,Snapdragon 860,Android,2228.0
+Samsung,6.8,20,5000,6,512,Apple A14,Android,3564.0
+Motorola,6.5,20,5500,12,32,Snapdragon 860,Android,3619.0
+Realme,5.5,12,4000,6,32,Snapdragon 750G,Android,2619.0
+Samsung,6.0,12,3000,12,512,Snapdragon 730G,Android,2563.0
+Samsung,6.2,20,5000,12,32,MediaTek Helio G95,Android,3388.0
+Realme,6.7,48,6000,2,256,Snapdragon 750G,Android,4118.0
+Apple,6.2,108,5500,4,512,MediaTek Dimensity 1200,iOS,4612.0
+Apple,6.0,32,3000,4,64,Exynos 980,iOS,2342.0
+Realme,6.8,108,4000,4,512,Snapdragon 750G,Android,3859.0
+Samsung,5.0,20,5000,4,128,Apple A13,Android,3154.0
+Apple,7.0,20,4500,3,32,Snapdragon 730G,iOS,2960.0
+Xiaomi,6.8,16,5500,2,256,Apple A14,Android,3544.0
+Vivo,6.2,24,4000,12,32,Snapdragon 730G,Android,2869.0
+Apple,6.0,108,5500,6,32,Apple A14,iOS,4377.0
+Oppo,5.5,12,4000,4,256,Snapdragon 720G,Android,2656.0
+Oppo,5.0,108,4500,4,128,Apple A14,Android,3856.0
+Vivo,6.5,16,5500,6,128,MediaTek Dimensity 1200,Android,3491.0
+Xiaomi,6.0,108,4000,3,32,Snapdragon 750G,Android,3544.0
+Vivo,5.0,20,3000,8,512,Snapdragon 860,Android,2504.0
+Apple,6.8,16,3000,2,128,Apple A14,iOS,2193.0
+Oppo,5.5,64,3500,2,512,Snapdragon 860,Android,3038.0
+OnePlus,6.7,20,6000,12,32,Apple A13,Android,3941.0
+Xiaomi,6.8,8,4500,8,32,Apple A14,Android,2957.0
+Xiaomi,6.8,8,5000,6,512,Apple A14,Android,3378.0
+Xiaomi,6.5,12,5500,4,32,Snapdragon 750G,Android,3399.0
+Apple,5.5,8,3000,6,64,Snapdragon 730G,iOS,2092.0
+Apple,6.8,16,4000,3,32,Snapdragon 730G,iOS,2687.0
+Motorola,5.0,48,5000,3,256,MediaTek Helio G95,Android,3535.0
+Oppo,5.0,24,5000,6,32,Snapdragon 860,Android,3213.0
+Vivo,6.7,20,4500,6,64,Apple A13,Android,3080.0
+Motorola,6.0,8,4500,6,128,Snapdragon 720G,Android,2879.0
+Motorola,7.0,16,5000,4,128,Apple A14,Android,3222.0
+Motorola,6.8,20,5500,8,64,MediaTek Helio G95,Android,3609.0
+Vivo,5.5,64,3500,4,512,Apple A13,Android,3067.0
+Apple,5.0,12,3500,6,512,Snapdragon 750G,iOS,2610.0
+Samsung,6.8,32,5500,2,128,Snapdragon 730G,Android,3663.0
+OnePlus,6.7,24,4000,8,64,MediaTek Dimensity 1200,Android,2908.0
+Xiaomi,6.0,32,4500,6,32,MediaTek Helio G95,Android,3156.0
+Oppo,6.2,48,3000,3,64,Apple A14,Android,2506.0
+Realme,6.0,32,4500,8,32,Snapdragon 860,Android,3182.0
+Vivo,6.7,48,5500,12,32,Snapdragon 730G,Android,3957.0
+Xiaomi,6.2,8,5000,4,128,Apple A13,Android,3087.0
+Apple,6.8,32,3000,2,64,MediaTek Helio G95,iOS,2296.0
+Xiaomi,6.8,108,3500,4,512,MediaTek Helio G95,Android,3575.0
+Realme,5.0,48,5000,12,64,Snapdragon 860,Android,3592.0
+Realme,6.5,64,3500,2,64,Snapdragon 750G,Android,2900.0
+Vivo,6.0,20,3000,4,128,Apple A13,Android,2216.0
+OnePlus,6.8,48,6000,2,128,Apple A13,Android,4039.0
+Xiaomi,6.7,64,5500,12,64,Exynos 980,Android,4117.0
+Motorola,6.0,48,4500,12,256,Snapdragon 750G,Android,3510.0
+Vivo,6.5,48,5000,12,64,MediaTek Dimensity 1200,Android,3699.0
+Xiaomi,6.8,24,6000,6,512,MediaTek Dimensity 1200,Android,4061.0
+Samsung,5.5,48,3000,3,256,Snapdragon 720G,Android,2588.0
+Xiaomi,5.0,48,3000,2,64,Apple A14,Android,2420.0
+Vivo,6.5,108,5500,6,512,Snapdragon 750G,Android,4638.0
+Vivo,6.5,16,5500,3,32,Snapdragon 860,Android,3446.0
+Samsung,6.0,108,4500,3,512,Apple A14,Android,4073.0
+Apple,6.8,8,3500,4,128,MediaTek Helio G95,iOS,2431.0
+Realme,6.8,20,6000,2,512,Snapdragon 730G,Android,3954.0
+Motorola,6.2,48,6000,12,128,Exynos 980,Android,4161.0
+Samsung,6.8,16,5000,8,64,Snapdragon 750G,Android,3280.0
+Vivo,6.7,64,4500,2,32,Snapdragon 860,Android,3338.0
+Vivo,6.7,64,4500,3,32,Snapdragon 730G,Android,3354.0
+Motorola,5.0,20,3000,3,128,Snapdragon 730G,Android,2151.0
+OnePlus,6.5,12,5000,3,256,MediaTek Helio G95,Android,3237.0
+Realme,6.5,48,3500,3,64,Exynos 980,Android,2720.0
+Realme,6.8,12,5000,4,128,Apple A13,Android,3202.0
+Motorola,6.0,16,3000,2,64,Snapdragon 730G,Android,2105.0
+OnePlus,6.2,16,5000,8,256,MediaTek Dimensity 1200,Android,3361.0
+Realme,6.5,32,5500,6,64,Snapdragon 720G,Android,3611.0
+Vivo,5.5,24,5000,3,512,MediaTek Dimensity 1200,Android,3452.0
+Apple,7.0,32,3500,6,32,Apple A14,iOS,2676.0
+Oppo,5.0,64,5000,2,128,MediaTek Dimensity 1200,Android,3591.0
+Xiaomi,5.5,48,3000,8,256,Snapdragon 750G,Android,2665.0
+Realme,6.8,32,3500,12,32,Apple A13,Android,2786.0
+Realme,6.7,108,4000,2,32,Snapdragon 730G,Android,3532.0
+Apple,6.7,8,4500,8,32,Snapdragon 750G,iOS,2924.0
+Xiaomi,6.2,64,5000,3,32,Exynos 980,Android,3599.0
+Realme,5.0,12,5000,2,256,Apple A13,Android,3154.0
+OnePlus,6.5,108,5500,8,512,Snapdragon 720G,Android,4630.0
+Samsung,5.5,64,6000,12,32,Snapdragon 860,Android,4321.0
+Samsung,6.5,12,3500,6,32,Snapdragon 750G,Android,2453.0
+OnePlus,6.0,8,4500,2,64,Apple A13,Android,2843.0
+Apple,5.0,24,6000,12,32,MediaTek Dimensity 1200,iOS,3860.0
+Apple,6.0,108,3500,12,64,Exynos 980,iOS,3540.0
+Apple,6.2,64,5000,4,256,Apple A13,iOS,3753.0
+Xiaomi,5.0,108,4000,12,512,Exynos 980,Android,3889.0
+Vivo,6.0,24,4500,6,512,Exynos 980,Android,3241.0
+Samsung,6.2,24,3500,12,256,Snapdragon 860,Android,2751.0
+Samsung,5.0,12,4500,2,512,Snapdragon 730G,Android,3064.0
+Vivo,6.5,108,3000,6,32,MediaTek Dimensity 1200,Android,3125.0
+Oppo,6.7,16,3000,12,64,Apple A13,Android,2350.0
+Xiaomi,5.5,12,6000,8,32,Snapdragon 750G,Android,3679.0
+Motorola,6.2,20,3000,3,128,Apple A13,Android,2223.0
+Samsung,6.0,32,4500,2,512,Apple A14,Android,3261.0
+Vivo,6.8,24,5000,12,128,Snapdragon 860,Android,3489.0
+Motorola,6.0,24,3000,2,256,Apple A14,Android,2347.0
+Apple,6.5,16,5000,6,256,Snapdragon 860,iOS,3339.0
+Realme,6.7,12,5500,4,32,Snapdragon 720G,Android,3368.0
+Vivo,6.7,32,4500,12,512,Snapdragon 860,Android,3481.0
+Vivo,5.0,8,4000,3,128,MediaTek Helio G95,Android,2591.0
+Motorola,6.2,48,6000,8,256,MediaTek Helio G95,Android,4170.0
+Samsung,5.5,48,5000,6,64,Apple A13,Android,3516.0
+Apple,7.0,20,5000,8,128,Snapdragon 860,iOS,3361.0
+Apple,6.7,32,3500,8,32,Snapdragon 720G,iOS,2707.0
+Vivo,7.0,108,4000,12,32,Apple A14,Android,3800.0
+Realme,7.0,32,3500,6,32,Apple A13,Android,2635.0
+Oppo,6.0,20,3500,4,32,Snapdragon 860,Android,2409.0
+Samsung,6.7,24,6000,3,128,Apple A14,Android,3766.0
+Vivo,6.0,108,6000,6,256,Apple A14,Android,4770.0
+OnePlus,6.7,64,4500,12,128,MediaTek Helio G95,Android,3583.0
+Xiaomi,5.5,20,4500,2,32,MediaTek Helio G95,Android,2911.0
+Motorola,7.0,12,3500,8,64,Apple A14,Android,2531.0
+OnePlus,6.7,64,5500,6,128,Exynos 980,Android,4051.0
+Motorola,5.0,8,5500,8,512,Snapdragon 720G,Android,3583.0
+Vivo,5.0,8,4000,8,128,Snapdragon 720G,Android,2648.0
+Xiaomi,6.5,64,3000,2,512,Apple A13,Android,2895.0
+Samsung,6.7,64,3500,4,256,MediaTek Helio G95,Android,3071.0
+Samsung,6.8,64,5500,4,64,MediaTek Helio G95,Android,3976.0
+Vivo,5.5,12,3000,6,32,Snapdragon 750G,Android,2157.0
+Vivo,6.8,108,6000,6,64,Apple A14,Android,4711.0
+Motorola,6.5,108,5500,8,256,MediaTek Dimensity 1200,Android,4584.0
+Xiaomi,6.5,8,4000,8,512,Apple A14,Android,2876.0
+Xiaomi,6.0,16,3000,8,128,Snapdragon 860,Android,2295.0
+Motorola,5.5,108,3500,2,512,Snapdragon 730G,Android,3514.0
+Samsung,6.0,20,4000,2,512,MediaTek Dimensity 1200,Android,2849.0
+Samsung,5.5,16,3000,4,256,Exynos 980,Android,2239.0
+Motorola,5.0,12,4000,2,512,Snapdragon 720G,Android,2810.0
+Motorola,6.0,64,5500,4,32,Snapdragon 860,Android,3876.0
+Realme,6.7,16,3000,3,128,Exynos 980,Android,2172.0
+Samsung,6.2,48,5500,3,128,Apple A13,Android,3811.0
+Realme,6.2,48,4500,8,32,MediaTek Helio G95,Android,3272.0
+Vivo,6.7,48,4500,12,64,Snapdragon 720G,Android,3467.0
+Vivo,5.5,48,3000,6,256,Snapdragon 730G,Android,2650.0
+Motorola,5.5,12,6000,8,512,Snapdragon 730G,Android,3918.0
+Apple,6.8,108,3000,2,32,Exynos 980,iOS,3101.0
+Realme,7.0,64,5500,12,256,Snapdragon 730G,Android,4232.0
+Xiaomi,7.0,64,4000,2,512,Apple A14,Android,3354.0
+Xiaomi,5.0,16,4000,12,128,Exynos 980,Android,2820.0
+Realme,5.0,48,5500,8,256,Apple A13,Android,3855.0
+Oppo,6.8,64,3000,2,32,MediaTek Helio G95,Android,2680.0
+Xiaomi,6.2,48,4500,2,512,Snapdragon 750G,Android,3388.0
+Apple,6.5,32,5000,3,128,MediaTek Helio G95,iOS,3324.0
+Oppo,6.8,108,4500,2,512,Snapdragon 730G,Android,4114.0
+Vivo,5.0,108,3500,2,128,Snapdragon 860,Android,3259.0
+Apple,6.5,20,4500,6,64,Snapdragon 730G,iOS,3069.0
+Motorola,6.0,24,3500,4,64,MediaTek Dimensity 1200,Android,2508.0
+Apple,6.2,12,4500,8,512,MediaTek Helio G95,iOS,3150.0
+Apple,6.7,64,4000,6,128,Snapdragon 860,iOS,3288.0
+Motorola,6.5,24,4500,8,256,Snapdragon 730G,Android,3160.0
+Vivo,6.5,108,6000,6,128,MediaTek Dimensity 1200,Android,4671.0
+Xiaomi,6.8,32,6000,6,32,MediaTek Dimensity 1200,Android,3929.0
+Apple,5.0,64,3000,3,256,Snapdragon 860,iOS,2654.0
+Oppo,5.0,64,3000,6,32,MediaTek Dimensity 1200,Android,2619.0
+Motorola,6.7,12,6000,4,64,MediaTek Helio G95,Android,3649.0
+Xiaomi,5.0,32,3000,12,128,Exynos 980,Android,2488.0
+Oppo,7.0,32,4500,4,64,Apple A14,Android,3111.0
+Vivo,5.0,108,6000,4,256,Snapdragon 860,Android,4673.0
+Oppo,6.2,24,3000,6,32,Exynos 980,Android,2311.0
+Realme,5.0,12,3000,3,64,MediaTek Dimensity 1200,Android,2087.0
+OnePlus,6.5,64,3000,4,512,Apple A14,Android,2917.0
+Xiaomi,6.7,16,4000,12,64,MediaTek Helio G95,Android,2837.0
+OnePlus,6.8,12,3000,8,256,Snapdragon 720G,Android,2397.0
+Oppo,5.5,32,5500,8,512,Snapdragon 720G,Android,3826.0
+Samsung,5.0,108,6000,4,256,MediaTek Helio G95,Android,4672.0
+Oppo,6.0,8,3000,8,128,Snapdragon 720G,Android,2166.0
+Apple,6.2,48,4500,3,32,Snapdragon 860,iOS,3210.0
+Xiaomi,6.2,20,3000,3,512,Apple A14,Android,2447.0
+Samsung,6.0,12,5000,6,256,Snapdragon 750G,Android,3221.0
+Realme,6.2,24,3000,8,256,Exynos 980,Android,2421.0
+Motorola,6.2,8,5000,6,512,Snapdragon 720G,Android,3395.0
+OnePlus,6.7,16,3000,4,256,Snapdragon 730G,Android,2284.0
+Oppo,6.0,16,4500,4,64,MediaTek Dimensity 1200,Android,2968.0
+OnePlus,5.5,32,5500,3,128,Apple A14,Android,3535.0
+Apple,6.5,108,3500,12,64,MediaTek Dimensity 1200,iOS,3540.0
+Xiaomi,6.8,24,5000,8,64,Apple A14,Android,3395.0
+Xiaomi,7.0,20,4500,6,512,Apple A13,Android,3265.0
+Realme,6.0,48,4000,8,128,Snapdragon 750G,Android,3131.0
+Vivo,6.0,24,3500,3,256,Exynos 980,Android,2622.0
+Xiaomi,6.5,64,5000,8,512,Snapdragon 860,Android,4010.0
+Vivo,7.0,16,6000,8,256,Apple A13,Android,3881.0
+Motorola,6.2,32,4000,4,128,Apple A14,Android,2853.0
+Motorola,5.0,48,4000,2,512,Apple A14,Android,3151.0
+Realme,6.2,12,5000,3,512,MediaTek Helio G95,Android,3324.0
+Xiaomi,5.5,16,3500,12,64,Apple A14,Android,2519.0
+Oppo,6.7,64,6000,2,32,MediaTek Helio G95,Android,4130.0
+Vivo,6.0,24,5500,4,512,Snapdragon 860,Android,3692.0
+Motorola,6.5,16,4000,3,32,Snapdragon 860,Android,2706.0
+Motorola,7.0,20,6000,2,32,Snapdragon 860,Android,3667.0
+Apple,6.8,108,4500,6,512,MediaTek Dimensity 1200,iOS,4185.0
+Oppo,6.0,12,4000,6,64,Apple A13,Android,2645.0
+Realme,6.2,32,5000,3,128,Snapdragon 860,Android,3362.0
+Vivo,6.8,24,5500,8,256,Snapdragon 720G,Android,3729.0
+Realme,6.2,24,5000,12,32,Exynos 980,Android,3388.0
+Apple,6.7,16,4000,2,64,Snapdragon 720G,iOS,2709.0
+Oppo,6.8,12,5500,8,512,Snapdragon 720G,Android,3723.0
+Motorola,6.7,48,4000,8,64,MediaTek Dimensity 1200,Android,3062.0
+Samsung,5.0,8,6000,4,256,Snapdragon 730G,Android,3630.0
+Xiaomi,6.7,20,3000,8,256,Snapdragon 720G,Android,2407.0
+Xiaomi,6.8,16,5000,4,32,Snapdragon 750G,Android,3158.0
+Oppo,5.0,32,4000,8,32,Snapdragon 860,Android,2848.0
+Vivo,5.0,64,3500,3,256,Exynos 980,Android,2881.0
+Apple,6.5,64,5000,4,128,Snapdragon 730G,iOS,3699.0
+Apple,6.5,16,4000,12,256,Apple A13,iOS,2935.0
+Samsung,6.5,48,3500,8,512,Snapdragon 860,Android,3045.0
+Realme,5.5,32,4000,12,128,MediaTek Dimensity 1200,Android,2999.0
+Xiaomi,6.8,48,3000,6,32,Exynos 980,Android,2581.0
+OnePlus,6.8,20,5000,4,512,Snapdragon 860,Android,3490.0
+Oppo,6.7,108,4000,6,512,MediaTek Dimensity 1200,Android,3880.0
+Apple,6.0,16,3500,6,32,Snapdragon 750G,iOS,2493.0
+Apple,5.0,64,4000,6,32,Apple A13,iOS,3101.0
+Samsung,5.0,16,3500,3,256,Snapdragon 860,Android,2488.0
+Vivo,6.8,64,3000,8,256,MediaTek Dimensity 1200,Android,2854.0
+Motorola,6.5,12,6000,2,128,Exynos 980,Android,3633.0
+Motorola,6.5,24,3500,12,512,Apple A14,Android,2920.0
+Realme,6.7,16,3500,12,256,Apple A14,Android,2755.0
+Oppo,5.0,108,3500,6,256,Snapdragon 750G,Android,3412.0
+Oppo,5.5,20,4000,8,512,MediaTek Helio G95,Android,2980.0
+OnePlus,6.8,48,4500,6,32,Snapdragon 730G,Android,3280.0
+Realme,6.5,20,3500,3,128,MediaTek Dimensity 1200,Android,2488.0
+Apple,6.2,108,5000,8,128,Exynos 980,iOS,4203.0
+Vivo,6.8,24,4000,2,128,Apple A14,Android,2815.0
+Samsung,6.0,32,4000,2,64,Apple A13,Android,2807.0
+Oppo,6.5,12,5500,12,64,Apple A13,Android,3612.0
+Xiaomi,6.7,8,4500,2,32,Apple A13,Android,2780.0
+Xiaomi,6.7,24,5500,12,512,Snapdragon 860,Android,3884.0
+Oppo,6.2,108,4000,2,512,MediaTek Helio G95,Android,3828.0
+Vivo,6.8,108,4500,8,32,Exynos 980,Android,3988.0
+Motorola,6.8,8,3000,8,512,Snapdragon 750G,Android,2395.0
+Motorola,7.0,24,4000,12,128,Snapdragon 860,Android,2990.0
+Motorola,6.8,20,6000,8,128,Exynos 980,Android,3851.0
+OnePlus,6.2,12,5000,4,64,Snapdragon 730G,Android,3181.0
+Apple,6.5,8,5000,3,32,Exynos 980,iOS,3079.0
+Oppo,6.2,108,3000,8,256,Snapdragon 860,Android,3326.0
+Vivo,6.8,32,4000,12,256,Snapdragon 730G,Android,3143.0
+Vivo,6.5,48,6000,12,128,MediaTek Dimensity 1200,Android,4182.0
+Realme,5.5,108,5500,3,128,Snapdragon 750G,Android,4344.0
+OnePlus,5.0,32,4000,4,128,Snapdragon 860,Android,2791.0
+Vivo,5.5,8,4000,8,512,Snapdragon 750G,Android,2866.0
+Motorola,5.5,108,3000,12,128,Snapdragon 730G,Android,3273.0
+Motorola,5.5,32,6000,12,64,Snapdragon 730G,Android,4001.0
+Apple,6.0,16,5500,2,512,MediaTek Dimensity 1200,iOS,3561.0
+Apple,6.2,24,4500,6,128,MediaTek Helio G95,iOS,3075.0
+Oppo,6.8,64,5500,3,128,MediaTek Dimensity 1200,Android,3914.0
+OnePlus,6.7,8,5500,8,512,Snapdragon 720G,Android,3697.0
+OnePlus,7.0,12,3500,8,512,Apple A13,Android,2686.0
+Xiaomi,5.0,8,6000,2,256,Snapdragon 730G,Android,3556.0
+Motorola,6.8,32,3000,8,256,Snapdragon 860,Android,2592.0
+Vivo,5.0,12,6000,12,128,Exynos 980,Android,3801.0
+Vivo,7.0,48,5000,6,128,Exynos 980,Android,3660.0
+OnePlus,6.8,64,5500,8,128,MediaTek Helio G95,Android,4020.0
+Oppo,5.5,24,3500,3,512,Apple A13,Android,2683.0
+Xiaomi,6.7,48,5000,4,32,MediaTek Dimensity 1200,Android,3516.0
+Oppo,6.5,64,3500,3,32,Snapdragon 730G,Android,2842.0
+OnePlus,7.0,32,3000,6,64,Snapdragon 730G,Android,2391.0
+Motorola,6.8,32,5000,4,128,Exynos 980,Android,3407.0
+Samsung,5.5,16,5000,8,128,Snapdragon 730G,Android,3263.0
+Xiaomi,6.5,12,4000,4,128,Snapdragon 860,Android,2660.0
+Vivo,6.0,48,4500,3,512,MediaTek Dimensity 1200,Android,3471.0
+Apple,6.7,8,3000,3,256,Snapdragon 860,iOS,2176.0
+Xiaomi,6.8,16,6000,8,256,Apple A13,Android,3928.0
+Apple,6.5,32,4000,4,256,Snapdragon 860,iOS,2937.0
+Apple,6.2,8,4000,12,128,MediaTek Helio G95,iOS,2832.0
+Oppo,6.8,64,4000,4,32,MediaTek Helio G95,Android,3216.0
+Samsung,6.7,12,4000,12,64,Snapdragon 750G,Android,2793.0
+Samsung,5.0,20,3500,3,128,Snapdragon 860,Android,2430.0
+Apple,6.7,64,3500,2,256,Apple A13,iOS,2989.0
+Xiaomi,6.5,8,4000,12,512,Apple A13,Android,3026.0
+Apple,5.5,64,3000,12,32,Snapdragon 860,iOS,2753.0
+Realme,7.0,32,6000,12,128,Snapdragon 730G,Android,4077.0
+Apple,6.8,32,4000,8,512,Snapdragon 730G,iOS,3202.0
+Motorola,6.0,32,5500,4,256,Apple A14,Android,3688.0
+Motorola,6.8,20,3500,3,128,Apple A13,Android,2530.0
+Samsung,5.5,64,4500,2,512,Snapdragon 720G,Android,3549.0
+Samsung,6.8,32,4500,4,128,Apple A13,Android,3127.0
+Motorola,6.2,20,4500,2,64,Exynos 980,Android,2975.0
+Xiaomi,5.5,108,5000,2,32,Snapdragon 750G,Android,4052.0
+Apple,6.0,8,3500,8,256,Snapdragon 860,iOS,2476.0
+Vivo,6.0,20,5500,2,32,Snapdragon 860,Android,3453.0
+Apple,6.0,8,6000,2,512,MediaTek Dimensity 1200,iOS,3777.0
+Vivo,6.0,20,5500,3,128,Snapdragon 720G,Android,3520.0
+Motorola,7.0,20,3500,6,64,MediaTek Helio G95,Android,2585.0
+Vivo,5.5,48,4000,12,128,Exynos 980,Android,3111.0
+Apple,5.0,48,5500,8,512,MediaTek Helio G95,iOS,3972.0
+Realme,6.5,20,3000,8,32,Apple A13,Android,2309.0
+Oppo,7.0,12,5500,3,64,Snapdragon 730G,Android,3443.0
+Realme,6.2,32,5000,8,64,Snapdragon 860,Android,3380.0
+Motorola,6.5,16,3500,12,256,Exynos 980,Android,2742.0
+Realme,6.0,24,5000,3,32,MediaTek Dimensity 1200,Android,3240.0
+Vivo,5.0,64,3500,2,64,Snapdragon 730G,Android,2844.0
+OnePlus,5.5,48,4000,8,256,Snapdragon 860,Android,3185.0
+Samsung,5.0,20,5500,3,512,Apple A13,Android,3654.0
+Oppo,5.0,16,5500,12,256,Exynos 980,Android,3623.0
+Xiaomi,6.2,108,3000,6,512,MediaTek Dimensity 1200,Android,3398.0
+Vivo,6.7,16,4000,4,256,Snapdragon 720G,Android,2797.0
+Samsung,5.5,108,3000,4,512,Snapdragon 730G,Android,3262.0
+Vivo,7.0,48,5000,4,128,Snapdragon 750G,Android,3613.0
+Xiaomi,6.8,64,3500,4,512,MediaTek Helio G95,Android,3203.0
+OnePlus,7.0,108,4000,12,512,Apple A13,Android,4011.0
+Vivo,6.8,48,3000,12,256,Snapdragon 750G,Android,2838.0
+Motorola,6.2,48,4000,4,128,Snapdragon 730G,Android,3038.0
+Realme,6.8,12,5000,2,32,Apple A14,Android,3104.0
+Xiaomi,6.7,32,6000,8,512,Snapdragon 730G,Android,4123.0
+Vivo,6.7,32,3000,2,128,Exynos 980,Android,2314.0
+Realme,5.5,32,4000,8,64,Snapdragon 750G,Android,2914.0
+Apple,5.5,64,3000,8,32,Snapdragon 720G,iOS,2683.0
+OnePlus,6.0,24,5000,2,512,Exynos 980,Android,3421.0
+OnePlus,6.5,12,6000,6,256,MediaTek Dimensity 1200,Android,3818.0
+Xiaomi,6.0,32,5000,6,512,Exynos 980,Android,3552.0
+Motorola,5.0,8,4500,3,128,Snapdragon 730G,Android,2802.0
+Oppo,6.0,108,4500,12,32,Snapdragon 750G,Android,3982.0
+Motorola,7.0,16,4000,4,512,Exynos 980,Android,2908.0
+Xiaomi,7.0,8,5000,12,256,Snapdragon 720G,Android,3426.0
+Realme,5.0,64,5500,8,128,Snapdragon 720G,Android,4011.0
+Vivo,5.0,64,3500,2,64,Snapdragon 860,Android,2805.0
+Vivo,6.8,64,4000,2,32,Snapdragon 860,Android,3152.0
+Oppo,6.0,32,5500,2,32,MediaTek Dimensity 1200,Android,3561.0
+Xiaomi,6.8,108,6000,4,256,Snapdragon 730G,Android,4725.0
+Motorola,5.5,48,6000,8,32,MediaTek Helio G95,Android,4051.0
+Samsung,6.5,32,4000,6,32,Snapdragon 730G,Android,2893.0
+OnePlus,7.0,16,5500,3,256,Snapdragon 860,Android,3588.0
+Motorola,6.8,24,5500,8,128,Snapdragon 750G,Android,3691.0
+OnePlus,5.5,8,5000,4,32,Exynos 980,Android,3099.0
+Samsung,6.8,64,6000,8,512,Snapdragon 730G,Android,4483.0
+Motorola,6.2,108,4500,3,64,MediaTek Dimensity 1200,Android,3868.0
+Oppo,6.0,32,6000,4,128,Apple A13,Android,3825.0
+Vivo,6.8,64,5500,12,512,Exynos 980,Android,4349.0
+Xiaomi,6.2,48,4000,8,32,Snapdragon 860,Android,3036.0
+OnePlus,6.8,12,3500,4,64,Snapdragon 750G,Android,2402.0
+Realme,7.0,48,3500,3,256,Snapdragon 730G,Android,2867.0
+Xiaomi,6.5,108,5500,6,256,Exynos 980,Android,4466.0
+Motorola,7.0,12,3000,8,512,Apple A13,Android,2441.0
+Xiaomi,6.5,20,4500,8,256,Snapdragon 720G,Android,3139.0
+Xiaomi,6.2,64,4500,12,256,MediaTek Helio G95,Android,3670.0
+Samsung,6.8,108,3000,8,64,Snapdragon 720G,Android,3230.0
+OnePlus,6.7,32,6000,4,64,Apple A13,Android,3848.0
+Samsung,5.5,20,3500,12,64,MediaTek Dimensity 1200,Android,2566.0
+Vivo,6.5,24,5000,12,64,Exynos 980,Android,3432.0
+Samsung,6.5,64,4500,12,256,Snapdragon 730G,Android,3722.0
+Samsung,6.5,64,5500,12,512,Apple A13,Android,4314.0
+Realme,7.0,8,3000,2,128,Snapdragon 730G,Android,2163.0
+Samsung,6.5,16,5500,12,64,Exynos 980,Android,3557.0
+Xiaomi,5.0,64,5000,2,32,MediaTek Helio G95,Android,3570.0
+Xiaomi,6.0,64,4500,12,256,MediaTek Helio G95,Android,3614.0
+Motorola,5.0,8,4000,8,128,Snapdragon 750G,Android,2692.0
+OnePlus,6.7,64,3000,8,128,Snapdragon 730G,Android,2752.0
+Oppo,6.8,12,3000,6,32,Snapdragon 720G,Android,2163.0
+Apple,5.0,16,5500,8,512,Apple A13,iOS,3663.0
+OnePlus,6.7,20,6000,6,128,Snapdragon 860,Android,3869.0
+Xiaomi,5.0,12,4000,8,32,Snapdragon 730G,Android,2624.0
+Motorola,5.0,12,5000,2,512,MediaTek Dimensity 1200,Android,3253.0
+Apple,6.8,32,6000,6,128,MediaTek Helio G95,iOS,3895.0
+Oppo,6.2,16,3500,12,128,MediaTek Helio G95,Android,2627.0
+Xiaomi,6.7,108,5500,6,256,Apple A14,Android,4551.0
+OnePlus,6.0,12,4000,3,256,MediaTek Dimensity 1200,Android,2757.0
+OnePlus,5.0,20,4500,12,256,Snapdragon 860,Android,3164.0
+Apple,6.5,32,4500,4,512,Apple A14,iOS,3299.0
+Realme,6.8,8,5000,6,32,Snapdragon 730G,Android,3117.0
+Xiaomi,6.7,108,3500,2,128,Snapdragon 860,Android,3411.0
+Motorola,5.0,16,5000,6,64,MediaTek Helio G95,Android,3211.0
+Oppo,7.0,24,3500,8,64,Snapdragon 750G,Android,2642.0
+Xiaomi,6.2,12,3500,6,128,Apple A13,Android,2507.0
+Samsung,6.7,24,5500,4,64,Exynos 980,Android,3569.0
+Samsung,5.5,64,3500,4,32,Snapdragon 720G,Android,2826.0
+Vivo,7.0,16,5000,4,64,Apple A13,Android,3212.0
+Oppo,5.0,16,5500,4,128,MediaTek Dimensity 1200,Android,3429.0
+Samsung,6.0,48,3500,2,256,MediaTek Dimensity 1200,Android,2783.0
+Realme,6.8,64,5500,6,64,Apple A13,Android,3942.0
+Xiaomi,7.0,16,5500,3,256,Apple A14,Android,3544.0
+Xiaomi,6.8,8,5000,12,128,Snapdragon 720G,Android,3366.0
+Samsung,6.8,108,5000,6,128,Apple A14,Android,4241.0
+Realme,5.0,8,4000,3,256,Snapdragon 720G,Android,2650.0
+Realme,6.2,8,3000,12,128,Snapdragon 750G,Android,2244.0
+Oppo,5.0,16,5000,12,256,Exynos 980,Android,3410.0
+Apple,5.5,24,5500,3,512,Snapdragon 730G,iOS,3722.0
+Realme,6.5,12,3500,12,32,MediaTek Dimensity 1200,Android,2545.0
+Realme,5.5,24,5000,4,64,Snapdragon 860,Android,3250.0
+Samsung,6.5,48,4500,4,512,Snapdragon 860,Android,3485.0
+Motorola,6.2,108,3000,2,128,MediaTek Helio G95,Android,3055.0
+OnePlus,5.5,12,3500,12,64,Snapdragon 720G,Android,2553.0
+Realme,5.0,48,3500,2,256,Snapdragon 750G,Android,2737.0
+Realme,5.0,16,4500,4,512,Snapdragon 750G,Android,3117.0
+Vivo,6.5,64,3500,8,512,Snapdragon 730G,Android,3245.0
+Oppo,6.0,24,6000,2,64,Apple A13,Android,3690.0
+Motorola,5.0,8,5500,4,32,Snapdragon 730G,Android,3288.0
+Motorola,6.0,108,4000,2,32,Apple A13,Android,3576.0
+Oppo,5.5,8,4500,2,256,MediaTek Helio G95,Android,2870.0
+Vivo,6.2,24,4000,2,128,Apple A13,Android,2723.0
+Realme,6.0,20,4500,12,128,Apple A13,Android,3145.0
+Apple,6.8,8,3500,2,64,Apple A13,iOS,2372.0
+Motorola,6.7,16,3000,2,64,Snapdragon 730G,Android,2137.0
+Motorola,7.0,16,3000,4,128,MediaTek Dimensity 1200,Android,2298.0
+Realme,5.5,8,5500,12,32,Snapdragon 730G,Android,3465.0
+Samsung,6.0,8,5500,6,128,MediaTek Helio G95,Android,3436.0
+Motorola,5.5,48,5000,3,256,Apple A14,Android,3518.0
+Realme,6.2,12,6000,3,512,Snapdragon 860,Android,3870.0
+Samsung,7.0,24,6000,2,64,Snapdragon 720G,Android,3757.0
+Vivo,5.5,48,4500,2,128,Snapdragon 720G,Android,3198.0
+Samsung,6.8,12,5000,6,512,Snapdragon 720G,Android,3442.0
+Realme,7.0,20,6000,8,128,Exynos 980,Android,3863.0
+Vivo,6.2,16,4500,6,512,MediaTek Dimensity 1200,Android,3200.0
+Vivo,6.5,8,6000,8,256,Apple A13,Android,3754.0
+Samsung,5.5,16,6000,12,128,MediaTek Dimensity 1200,Android,3877.0
+Samsung,6.5,64,4500,6,128,Snapdragon 750G,Android,3522.0
+Xiaomi,5.5,48,5000,12,64,Snapdragon 860,Android,3590.0
+Oppo,6.2,64,3500,3,32,MediaTek Helio G95,Android,2839.0
+Vivo,6.7,16,3000,12,32,Snapdragon 860,Android,2383.0
+Xiaomi,5.0,24,4500,3,512,Snapdragon 730G,Android,3115.0
+Samsung,7.0,64,3500,2,256,Exynos 980,Android,2989.0
+Apple,6.0,64,6000,6,512,Snapdragon 860,iOS,4423.0
+Samsung,5.0,8,4500,12,512,Snapdragon 720G,Android,3164.0
+Xiaomi,6.7,20,3500,2,64,Apple A13,Android,2472.0
+Oppo,5.0,108,4000,8,512,Exynos 980,Android,3817.0
+Xiaomi,6.5,20,4500,3,128,Snapdragon 860,Android,3033.0
+Samsung,6.2,48,5500,12,512,MediaTek Dimensity 1200,Android,4181.0
+Vivo,7.0,24,6000,2,128,Apple A14,Android,3793.0
+Motorola,6.2,48,5500,4,32,Exynos 980,Android,3740.0
+Samsung,5.0,12,4000,6,256,MediaTek Helio G95,Android,2701.0
+Motorola,6.8,32,4500,4,128,Apple A13,Android,3128.0
+OnePlus,5.0,64,5000,4,32,Snapdragon 730G,Android,3626.0
+Samsung,5.5,32,3500,2,512,Snapdragon 720G,Android,2723.0
+Xiaomi,7.0,108,4000,3,512,Snapdragon 860,Android,3879.0
+Realme,6.2,64,5000,4,64,MediaTek Dimensity 1200,Android,3629.0
+Vivo,7.0,16,4000,12,64,Apple A13,Android,2861.0
+Samsung,6.0,108,5000,4,128,MediaTek Dimensity 1200,Android,4119.0
+Realme,6.5,64,3500,12,32,Snapdragon 860,Android,3074.0
+Oppo,6.0,48,6000,4,128,Apple A13,Android,4050.0
+Samsung,6.2,20,4500,12,128,Apple A13,Android,3169.0
+OnePlus,6.5,48,5500,8,512,Snapdragon 730G,Android,4067.0
+OnePlus,6.7,24,4500,3,256,Exynos 980,Android,3117.0
+Vivo,6.5,12,3000,2,256,Snapdragon 720G,Android,2211.0
+Apple,5.0,24,5500,3,512,Apple A14,iOS,3662.0
+Realme,7.0,24,5000,4,64,MediaTek Dimensity 1200,Android,3258.0
+Samsung,6.8,20,6000,4,512,Snapdragon 720G,Android,4003.0
+Realme,6.8,8,4500,4,512,Apple A13,Android,3153.0
+OnePlus,6.0,16,5000,2,32,Exynos 980,Android,3079.0
+Xiaomi,6.7,24,5500,3,256,Snapdragon 750G,Android,3564.0
+Xiaomi,6.8,48,5000,4,64,MediaTek Helio G95,Android,3531.0
+Realme,6.0,24,4000,12,256,Apple A14,Android,2958.0
+Vivo,5.5,48,5000,2,128,Snapdragon 750G,Android,3414.0
+Realme,7.0,16,3500,3,256,Apple A14,Android,2598.0
+Samsung,5.0,20,6000,2,64,Snapdragon 750G,Android,3659.0
+Oppo,6.0,12,6000,3,32,MediaTek Dimensity 1200,Android,3595.0
+Xiaomi,6.2,12,5000,2,32,Apple A14,Android,3135.0
+OnePlus,6.7,12,5000,12,32,Snapdragon 720G,Android,3283.0
+Samsung,6.7,24,4500,3,256,Snapdragon 750G,Android,3155.0
+Xiaomi,6.5,24,4000,4,128,Apple A14,Android,2794.0
+Samsung,6.7,12,3500,6,512,Snapdragon 720G,Android,2719.0
+Vivo,6.5,32,4500,12,512,Snapdragon 860,Android,3530.0
+Vivo,6.7,32,4000,6,512,MediaTek Dimensity 1200,Android,3169.0
+Apple,6.2,20,3000,4,128,Apple A14,iOS,2250.0
+Motorola,5.5,20,3000,6,256,Exynos 980,Android,2286.0
+Xiaomi,6.8,12,3500,12,64,Snapdragon 750G,Android,2582.0
+Samsung,6.8,8,5500,12,512,Snapdragon 750G,Android,3798.0
+Motorola,6.2,108,4500,8,64,Snapdragon 750G,Android,3977.0
+Apple,6.8,12,5000,3,128,Apple A14,iOS,3198.0
+Samsung,6.7,64,6000,6,64,MediaTek Dimensity 1200,Android,4212.0
+Xiaomi,5.0,24,3500,4,32,Apple A13,Android,2397.0
+Vivo,7.0,24,5000,6,128,Snapdragon 750G,Android,3353.0
+Samsung,5.5,48,4500,4,256,Snapdragon 720G,Android,3360.0
+Motorola,6.5,32,3500,6,64,Snapdragon 860,Android,2622.0
+OnePlus,7.0,48,4500,8,32,Snapdragon 720G,Android,3362.0
+Apple,6.2,48,5500,8,64,Snapdragon 750G,iOS,3869.0
+Xiaomi,6.0,20,3500,8,512,Snapdragon 730G,Android,2811.0
+Samsung,6.7,8,3500,2,128,Apple A13,Android,2385.0
+Realme,6.0,48,3500,4,32,MediaTek Helio G95,Android,2692.0
+Oppo,5.5,48,3500,3,64,Snapdragon 750G,Android,2677.0
+Samsung,7.0,8,4500,2,64,Snapdragon 730G,Android,2805.0
+Apple,6.8,12,4500,3,32,Apple A14,iOS,2872.0
+Samsung,6.8,8,6000,4,64,Snapdragon 720G,Android,3584.0
+OnePlus,6.7,24,5500,12,512,Snapdragon 750G,Android,3928.0
+Vivo,7.0,48,5000,12,128,MediaTek Dimensity 1200,Android,3751.0
+Vivo,6.5,64,3000,12,256,Snapdragon 730G,Android,2969.0
+Realme,5.0,24,5000,3,256,MediaTek Helio G95,Android,3302.0
+Xiaomi,6.8,20,3500,8,32,MediaTek Helio G95,Android,2599.0
+Motorola,6.5,8,4500,8,64,Snapdragon 730G,Android,2906.0
+Xiaomi,6.5,16,3000,3,256,Snapdragon 730G,Android,2322.0
+Oppo,6.7,12,5000,12,256,Apple A14,Android,3425.0
+Apple,6.5,64,4500,4,128,Snapdragon 860,iOS,3415.0
+Realme,7.0,16,4000,8,256,Apple A14,Android,2851.0
+OnePlus,6.2,108,6000,4,32,Snapdragon 750G,Android,4577.0
+Apple,5.5,24,3500,8,256,Snapdragon 750G,iOS,2603.0
+OnePlus,6.8,108,4500,2,64,MediaTek Helio G95,Android,3869.0
+Realme,6.2,12,4000,2,64,Snapdragon 860,Android,2620.0
+Samsung,7.0,48,4500,3,64,MediaTek Dimensity 1200,Android,3317.0
+Samsung,7.0,12,5500,8,128,Snapdragon 730G,Android,3585.0
+Samsung,5.5,16,4000,8,32,Apple A14,Android,2752.0
+Realme,5.5,24,4000,3,128,Snapdragon 720G,Android,2785.0
+Realme,6.8,20,5000,2,512,Apple A14,Android,3476.0
+Apple,6.0,32,5000,3,512,Snapdragon 750G,iOS,3575.0
+Samsung,6.2,12,6000,2,32,Apple A14,Android,3555.0
+Samsung,6.2,24,6000,6,512,MediaTek Helio G95,Android,4058.0
+Xiaomi,6.5,108,3000,12,512,Snapdragon 860,Android,3477.0
+Samsung,6.5,32,5500,4,512,MediaTek Helio G95,Android,3786.0
+Samsung,6.7,12,3000,6,64,Exynos 980,Android,2190.0
+Motorola,6.2,32,6000,2,128,Exynos 980,Android,3796.0
+Oppo,6.5,48,4500,4,512,MediaTek Helio G95,Android,3501.0
+Samsung,6.8,64,5000,12,128,Exynos 980,Android,3866.0
+Oppo,5.0,32,5000,12,128,Snapdragon 720G,Android,3498.0
+Samsung,6.8,108,5500,4,512,MediaTek Dimensity 1200,Android,4583.0
+Motorola,5.5,16,5000,4,256,Snapdragon 860,Android,3225.0
+Realme,5.0,16,5000,12,32,Apple A14,Android,3300.0
+Xiaomi,5.5,48,3500,4,64,MediaTek Helio G95,Android,2688.0
+Oppo,6.5,108,3500,8,64,Snapdragon 750G,Android,3481.0
+Vivo,5.5,108,4000,8,512,Snapdragon 860,Android,3849.0
+Oppo,6.5,16,4500,3,128,MediaTek Helio G95,Android,2971.0
+Realme,7.0,12,4500,2,32,Snapdragon 860,Android,2851.0
+OnePlus,6.2,108,3500,12,64,Apple A14,Android,3472.0
+Apple,6.5,48,4500,8,32,MediaTek Dimensity 1200,iOS,3313.0
+Samsung,6.5,64,4000,2,64,Apple A14,Android,3117.0
+OnePlus,5.5,20,3000,4,256,Snapdragon 750G,Android,2298.0
+Motorola,6.0,16,3500,2,64,Snapdragon 750G,Android,2337.0
+Oppo,5.5,64,3000,12,256,Apple A14,Android,2904.0
+Oppo,7.0,64,4500,2,32,Exynos 980,Android,3404.0
+Realme,5.5,64,3500,2,64,Apple A14,Android,2810.0
+OnePlus,6.7,16,4500,4,32,Snapdragon 730G,Android,2949.0
+Apple,6.2,8,5500,4,32,MediaTek Helio G95,iOS,3342.0
+Motorola,6.5,8,3000,12,256,Snapdragon 730G,Android,2389.0
+Oppo,7.0,20,5500,3,32,Snapdragon 750G,Android,3427.0
+Motorola,6.8,12,6000,6,512,Snapdragon 730G,Android,3946.0
+Realme,7.0,8,4000,4,32,Apple A13,Android,2629.0
+Xiaomi,6.8,108,6000,6,256,Exynos 980,Android,4805.0
+Motorola,6.5,20,4500,12,32,Snapdragon 720G,Android,3162.0
+Apple,5.0,32,6000,2,128,Snapdragon 720G,iOS,3781.0
+Vivo,5.0,24,3000,12,256,Snapdragon 750G,Android,2420.0
+Realme,6.8,20,5000,8,128,Exynos 980,Android,3368.0
+Oppo,6.7,108,3000,6,512,Apple A14,Android,3438.0
+Samsung,6.2,24,6000,12,32,Snapdragon 730G,Android,3891.0
+Apple,7.0,32,5000,3,64,MediaTek Dimensity 1200,iOS,3404.0
+Samsung,6.7,48,3500,2,32,Apple A13,Android,2685.0
+Realme,6.7,8,4500,3,128,Apple A14,Android,2936.0
+Apple,6.7,48,4500,6,32,Snapdragon 720G,iOS,3278.0
+Motorola,5.5,64,5500,8,128,Apple A13,Android,4030.0
+Xiaomi,6.8,32,5000,2,64,Apple A13,Android,3371.0
+Apple,6.7,32,5000,6,32,Apple A13,iOS,3399.0
+Realme,6.7,20,3500,2,256,Apple A13,Android,2593.0
+Xiaomi,6.2,48,3500,4,256,Apple A13,Android,2827.0
+Oppo,5.0,20,5000,2,32,Snapdragon 750G,Android,3082.0
+Oppo,6.7,24,6000,4,128,Snapdragon 720G,Android,3779.0
+OnePlus,6.0,12,5500,4,64,MediaTek Dimensity 1200,Android,3420.0

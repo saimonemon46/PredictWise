@@ -1,0 +1,39 @@
+ml_app/
+│
+├── models/                # ML model files
+│   ├── laptop_model.pkl
+│   ├── car_model.pkl
+│   └── mobile_model.pkl
+│
+├── app/
+│   ├── main.py            # Main FastAPI app
+│   ├── database.py        # DB connection
+│   ├── models.py          # SQLAlchemy models (users, admin, predictions)
+│   ├── schemas.py         # Pydantic schemas
+│   ├── auth.py            # Authentication utils
+│   ├── utils/
+│   │   └── ml_model.py    # Load ML models
+│   └── routes/
+│       ├── auth_routes.py  # login, signup, logout
+│       ├── user.py         # user dashboard, predict, history
+│       ├── admin.py        # admin dashboard, user management
+│       └── ml/             # ML prediction routes
+│           ├── laptop.py
+│           ├── car.py
+│           └── mobile.py
+│
+├── templates/
+│   ├── index.html
+│   ├── signup.html
+│   ├── login.html
+│   ├── user_dashboard.html
+│   ├── admin_dashboard.html
+│   ├── history.html
+│   ├── laptop_form.html
+│   ├── car_form.html
+│   └── mobile_form.html
+│
+├── static/
+│   └── style.css
+│
+└── requirements.txt

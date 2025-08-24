@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <h1>Welcome, {{ user.name }}</h1>
+        <a href="/logout"><button>Logout</button></a>
+
+        <h2>Predict Laptop Price</h2>
+        <form method="post" action="/laptop/predict/{{ user.id }}">
+            <!-- Add input fields for laptop features -->
+            Brand: <input type="text" name="brand" required><br><br>
+            RAM (GB): <input type="number" name="ram" required><br><br>
+            CPU: <input type="text" name="cpu" required><br><br>
+            <input type="submit" value="Predict">
+        </form>
+
+        {% if prediction %}
+        <h3>Predicted Price: {{ prediction }}</h3>
+        {% endif %}
+
+        <h2>History</h2>
+        <table>
+            <tr>
+                <th>Model Type</th>
+                <th>Features</th>
+                <th>Price</th>
+            </tr>
+            {% for p in history %}
+            <tr>
+                <td>{{ p.model_type }}</td>
+                <td>{{ p.features }}</td>
+                <td>{{ p.predicted_price }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+</body>
+</html>
