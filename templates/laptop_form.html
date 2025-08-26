@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Laptop Price Predictor</title>
+    <link rel="stylesheet" href="/static/lap_input.css">
+</head>
+<body>
+    <div class="index"> 
+
+        <h1>Laptop Price Predictor</h1>
+        <form action="/laptop_predict" method="post">
+            Brand: 
+            <select name="company">
+                {% for c in companies %}<option value="{{c}}">{{c}}</option>{% endfor %}
+            </select><br><br>
+
+            Type: 
+                <select name="type">
+                    {% for t in types %}
+                        <option value="{{t}}">{{t}}</option>
+                    {% endfor %}
+                </select>
+
+
+            RAM (GB): <input type="number" name="ram" value="8"><br><br>
+            Weight (kg): <input type="number" step="0.1" name="weight" value="1.5"><br><br>
+
+            Touchscreen:
+            <select name="touchscreen">
+                <option>No</option>
+                <option>Yes</option>
+            </select><br><br>
+
+            IPS:
+            <select name="ips">
+                <option>No</option>
+                <option>Yes</option>
+            </select><br><br>
+
+            Screen Size (inches): <input type="number" step="0.1" name="screen_size" value="13"><br><br>
+
+            Resolution:
+            <select name="resolution">
+                <option>1920x1080</option>
+                <option>1366x768</option>
+                <option>1600x900</option>
+                <option>3840x2160</option>
+            </select><br><br>
+
+            CPU:
+            <select name="cpu">
+                {% for c in cpus %}<option value="{{c}}">{{c}}</option>{% endfor %}
+            </select><br><br>
+
+            HDD (GB): <input type="number" name="hdd" value="512"><br><br>
+            SSD (GB): <input type="number" name="ssd" value="256"><br><br>
+
+            GPU:
+            <select name="gpu">
+                {% for g in gpus %}<option value="{{g}}">{{g}}</option>{% endfor %}
+            </select><br><br>
+
+            OS:
+            <select name="os">
+                {% for o in oss %}<option value="{{o}}">{{o}}</option>{% endfor %}
+            </select><br><br>
+
+            <input type="submit" value="Predict Price">
+        </form>
+
+        {% if prediction %}
+        <h2>Predicted Price: BDT: {{ prediction }}</h2>
+        {% endif %}
+
+
+
+
+        <button >History</button>
+    </div>
+</body>
+</html>

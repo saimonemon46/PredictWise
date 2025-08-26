@@ -1,33 +1,10 @@
-from sqlalchemy import create_engine
-from sqlalchemy.ext.declarative import declarative_base
-from sqlalchemy.orm import sessionmaker
+from sqlmodel import SQLModel, create_engine, Session
 
-DATABASE_URL = "postgresql://ml_app_user:password123@localhost:5432/ml_app_db"
+# Corrected URL with @ separating password and host
+DATABASE_URL = "postgresql+psycopg2://postgres:AUNTY420@localhost:5432/predictwise"
 
-engine = create_engine(DATABASE_URL)
-SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
-Base = declarative_base()
+engine = create_engine(DATABASE_URL, echo=True)
 
-# Dependency
-def get_db():
-    db = SessionLocal()
-    try:
-        yield db
-    finally:
-        db.close()
-
-
-
-
-
-
-
-
-# -- Create the database
-# CREATE DATABASE ml_app_db;
-
-# -- Create a user for the app
-# CREATE USER ml_app_user WITH PASSWORD 'password123';
-
-# -- Grant privileges
-# GRANT ALL PRIVILEGES ON DATABASE ml_app_db TO ml_app_user;
+def init_db():
+    from app.models import User
+    SQLModel.metadata.create_all(engine)  # creates tables automatically

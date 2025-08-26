@@ -1,16 +1,46 @@
 from fastapi import FastAPI
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
-from app.routes import auth_routes, user, admin
-from app.routes.ml import laptop, car, mobile
+from app.routes import auth_routes, user_dashboard
+from app.routes.ml import lap_predict, lap_history, car_predict, car_history
+from app.database import init_db
 
-app = FastAPI()
+
+
+
+app = FastAPI(title="PredictWise App")
+
+@app.on_event("startup")
+def on_startup():
+    init_db()  # creates tables automatically if they don't exist
+
 app.mount("/static", StaticFiles(directory="static"), name="static")
 templates = Jinja2Templates(directory="templates")
 
+
+from fastapi import Request
+
+# @app.get("/")
+# def home(request: Request):
+#     return {"message": "Welcome to PredictWise!"}
+
+
+
+@app.get("/")
+def home(request: Request):
+    return templates.TemplateResponse("index.html", {"request": request})
+
+
+
+
+
 app.include_router(auth_routes.router)
-app.include_router(user.router)
-app.include_router(admin.router)
-app.include_router(laptop.router)
-app.include_router(car.router)
-app.include_router(mobile.router)
+app.include_router(user_dashboard.router)
+# app.include_router(admin.router)
+app.include_router(lap_predict.router)
+app.include_router(lap_history.router)
+
+app.include_router(car_predict.router)
+# app.include_router(car_history.router)
+
+

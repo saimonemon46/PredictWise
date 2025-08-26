@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Price Prediction</title>
+     <link rel="stylesheet" href="/static/car_form.css">
+
+</head>
+<body>
+    <div class="container">
+        <h2>Car Price Prediction</h2>
+
+        {% if saved %}
+            <p class="success">Prediction saved successfully!</p>
+        {% endif %}
+
+        <form method="post" action="/car_predict">
+            <!-- Year -->
+            <label for="year">Year:</label>
+            <select name="year" id="year">
+                {% for y in years %}
+                    <option value="{{ y }}">{{ y }}</option>
+                {% endfor %}
+            </select>
+
+            <!-- KM Driven -->
+            <label for="km_driven">KM Driven:</label>
+            <select name="km_driven" id="km_driven">
+                {% for km in km_range %}
+                    <option value="{{ km }}">{{ km }}</option>
+                {% endfor %}
+            </select>
+
+            <!-- Fuel -->
+            <label for="fuel">Fuel Type:</label>
+            <select name="fuel" id="fuel">
+                {% for f in fuels %}
+                    <option value="{{ f }}">{{ f }}</option>
+                {% endfor %}
+            </select>
+
+            <!-- Seller Type -->
+            <label for="seller_type">Seller Type:</label>
+            <select name="seller_type" id="seller_type">
+                {% for s in seller_types %}
+                    <option value="{{ s }}">{{ s }}</option>
+                {% endfor %}
+            </select>
+
+            <!-- Transmission -->
+            <label for="transmission">Transmission:</label>
+            <select name="transmission" id="transmission">
+                {% for t in transmissions %}
+                    <option value="{{ t }}">{{ t }}</option>
+                {% endfor %}
+            </select>
+
+            <!-- Owner -->
+            <label for="owner">Owner Type:</label>
+            <select name="owner" id="owner">
+                {% for o in owners %}
+                    <option value="{{ o }}">{{ o }}</option>
+                {% endfor %}
+            </select>
+
+            <!-- Seats -->
+            <label for="seats">Seats:</label>
+            <select name="seats" id="seats">
+                {% for s in seats_range %}
+                    <option value="{{ s }}">{{ s }}</option>
+                {% endfor %}
+            </select>
+
+            <!-- Torque RPM -->
+            <label for="torque_rpm">Torque (RPM):</label>
+            <select name="torque_rpm" id="torque_rpm">
+                {% for t in torque_range %}
+                    <option value="{{ t }}">{{ t }}</option>
+                {% endfor %}
+            </select>
+
+            <!-- Mileage -->
+            <label for="mil_kmpl">Mileage (KMPL):</label>
+            <select name="mil_kmpl" id="mil_kmpl">
+                {% for m in mil_range %}
+                    <option value="{{ m }}">{{ m }}</option>
+                {% endfor %}
+            </select>
+
+            <!-- Engine CC -->
+            <label for="engine_cc">Engine CC:</label>
+            <select name="engine_cc" id="engine_cc">
+                {% for e in engine_range %}
+                    <option value="{{ e }}">{{ e }}</option>
+                {% endfor %}
+            </select>
+
+            <!-- Max Power -->
+            <label for="max_power_num">Max Power:</label>
+            <select name="max_power_num" id="max_power_num">
+                {% for p in power_range %}
+                    <option value="{{ p }}">{{ p }}</option>
+                {% endfor %}
+            </select>
+
+            <!-- Submit -->
+            <button type="submit">Predict Price</button>
+        </form>
+
+        {% if prediction %}
+            <h3>Predicted Price: BDT: {{ prediction }}</h3>
+        {% endif %}
+    </div>
+</body>
+</html>

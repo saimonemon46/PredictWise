@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Laptop Prediction History</title>
+    <!-- <link rel="stylesheet" href="/static/lap_history.css">  -->
+    
+</head>
+<body>
+
+<div class="history">
+    <h2>Prediction History ({{ count }} records)</h2>
+
+    <!-- Filter/Sort Form -->
+    <form method="get" action="/lap_history">
+        <label>Company:</label>
+        <select name="company">
+            <option value="">All</option>
+            {% for c in companies %}
+                <option value="{{ c }}" {% if request.query_params.get('company') == c %}selected{% endif %}>{{ c }}</option>
+            {% endfor %}
+        </select>
+
+        <label>Type:</label>
+        <select name="type">
+            <option value="">All</option>
+            {% for t in types %}
+                <option value="{{ t }}" {% if request.query_params.get('type') == t %}selected{% endif %}>{{ t }}</option>
+            {% endfor %}
+        </select>
+
+        <label>Sort By:</label>
+        <select name="sort_by">
+            <option value="">--</option>
+            <option value="company" {% if request.query_params.get('sort_by') == 'company' %}selected{% endif %}>Company</option>
+            <option value="type" {% if request.query_params.get('sort_by') == 'type' %}selected{% endif %}>Type</option>
+        </select>
+
+        <select name="sort_dir">
+            <option value="asc" {% if request.query_params.get('sort_dir') == 'asc' %}selected{% endif %}>ASC</option>
+            <option value="desc" {% if request.query_params.get('sort_dir') == 'desc' %}selected{% endif %}>DESC</option>
+        </select>
+
+        <button type="submit">Apply</button>
+    </form>
+
+    <!-- Download links preserving filters -->
+    <p>
+        <a href="/lap_history/export/csv?{{ request.query_params|urlencode }}">Download CSV</a> | 
+        <a href="/lap_history/export/excel?{{ request.query_params|urlencode }}">Download Excel</a> | 
+        <a href="/lap_history/export/pdf?{{ request.query_params|urlencode }}">Download PDF</a>
+    </p>
+
+    <!-- Data Table -->
+    <table>
+        <thead>
+            {% if rows %}
+            <tr>
+                {% for col in rows[0].keys() %}
+                    <th>{{ col }}</th>
+                {% endfor %}
+            </tr>
+            {% endif %}
+        </thead>
+        <tbody>
+            {% for row in rows %}
+            <tr>
+                {% for v in row.values() %}
+                    <td>{{ v }}</td>
+                {% endfor %}
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>

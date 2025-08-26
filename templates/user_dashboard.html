@@ -2,41 +2,51 @@
 <html>
 <head>
     <title>User Dashboard</title>
-    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="/static/user_dashboard.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f7f7;
+            margin: 0;
+            padding: 0;
+        }
+        .dashboard-container {
+            max-width: 800px;
+            margin: 50px auto;
+            background-color: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 30px;
+        }
+        .dashboard-container button {
+            margin: 10px;
+            padding: 15px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background-color: #4CAF50;
+            color: white;
+            transition: background-color 0.3s ease;
+        }
+        .dashboard-container button:hover {
+            background-color: #45a049;
+        }
+    </style>
 </head>
 <body>
-    <div class="dashboard">
-        <h1>Welcome, {{ user.name }}</h1>
-        <a href="/logout"><button>Logout</button></a>
+    <div class="dashboard-container">
+        <h1>Welcome to PredictWise, {{ user.name }}!</h1>
 
-        <h2>Predict Laptop Price</h2>
-        <form method="post" action="/laptop/predict/{{ user.id }}">
-            <!-- Add input fields for laptop features -->
-            Brand: <input type="text" name="brand" required><br><br>
-            RAM (GB): <input type="number" name="ram" required><br><br>
-            CPU: <input type="text" name="cpu" required><br><br>
-            <input type="submit" value="Predict">
-        </form>
-
-        {% if prediction %}
-        <h3>Predicted Price: {{ prediction }}</h3>
-        {% endif %}
-
-        <h2>History</h2>
-        <table>
-            <tr>
-                <th>Model Type</th>
-                <th>Features</th>
-                <th>Price</th>
-            </tr>
-            {% for p in history %}
-            <tr>
-                <td>{{ p.model_type }}</td>
-                <td>{{ p.features }}</td>
-                <td>{{ p.predicted_price }}</td>
-            </tr>
-            {% endfor %}
-        </table>
+        <button onclick="window.location.href='/laptop_form'">Laptop Prediction</button>
+        <button onclick="window.location.href='/car_form'">Car Prediction</button>
+        <button onclick="window.location.href='/profile'">View Profile</button>
+        <button onclick="window.location.href='/lap_history'">View History</button>
     </div>
 </body>
 </html>

@@ -1,19 +1,26 @@
 import pickle
+import os
+import numpy as np
 
-# Load models
-with open("models/laptop_model.pkl", "rb") as f:
-    laptop_model = pickle.load(f)
+# Base path to models folder (relative to ml_model.py)
+BASE_DIR = os.path.join(os.path.dirname(__file__), "..", "..", "models")
 
-with open("models/car_model.pkl", "rb") as f:
-    car_model = pickle.load(f)
+# Laptop data and model
+with open(os.path.join(BASE_DIR, "Lap_data.pkl"), "rb") as f:
+    lapData = pickle.load(f)
 
-with open("models/mobile_model.pkl", "rb") as f:
-    mobile_model = pickle.load(f)
+with open(os.path.join(BASE_DIR, "Lap_model.pkl"), "rb") as f:
+    lapPipe = pickle.load(f)
 
-def predict_price(model_type: str, features: dict):
-    if model_type == "laptop":
-        return laptop_model.predict([list(features.values())])[0]
-    elif model_type == "car":
-        return car_model.predict([list(features.values())])[0]
-    elif model_type == "mobile":
-        return mobile_model.predict([list(features.values())])[0]
+def predict_lap_price(data):
+    return int(np.exp(lapPipe.predict(data)[0]))
+
+# Car data and model
+with open(os.path.join(BASE_DIR, "car_data.pkl"), "rb") as f:
+    carData = pickle.load(f)
+
+with open(os.path.join(BASE_DIR, "car_model.pkl"), "rb") as f:
+    carPipe = pickle.load(f)
+
+def predict_car_price(data):
+    return int(np.exp(carPipe.predict(data)[0]))
