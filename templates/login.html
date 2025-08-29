@@ -2,19 +2,20 @@
 <html>
 <head>
     <title>Login</title>
-    <link rel="stylesheet" href="/static/login.css">
+    <link rel="stylesheet" href="/static/login_page.css">
 </head>
 <body>
     <div class="form-container">
         <h1>Login</h1>
         <form method="post" action="/login">
-            <label>Email:</label>
-            <input type="email" name="email" required><br><br>
-
-            <label>Password:</label>
-            <input type="password" name="password" required><br><br>
-
-            <input type="submit" value="Login">
+        Email: <input type="email" name="email"><br>
+        Password: <input type="password" name="password"><br>
+        Role:
+        <select name="role">
+            <option value="user">User</option>
+            <option value="admin">Admin</option>
+        </select><br>
+        <input type="submit" value="Login">
         </form>
         <p>Don't have an account? <a href="/signup">Sign Up</a></p>
     </div>

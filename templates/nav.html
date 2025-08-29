@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f7f7;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Top Navbar */
+        .topnav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: linear-gradient(90deg, #303a31, #1c221d);
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            z-index: 1000;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+        }
+
+        .topnav a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+            font-size: 17px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .topnav a:hover {
+            background-color: #45a049;
+            color: white;
+        }
+
+        /* Main content */
+        .dashboard-container {
+            max-width: 800px;
+            margin: 120px auto 60px auto; /* leave space for navbar */
+            background-color: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+
+        .dashboard-container button {
+            margin: 10px;
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background-color: #4CAF50;
+            color: white;
+            transition: background-color 0.3s;
+        }
+
+        .dashboard-container button:hover {
+            background-color: #45a049;
+        }
+
+        /* Footer */
+        .footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: linear-gradient(90deg, #303a31, #1c221d);
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Top Navbar -->
+<div class="topnav">
+    <a href="/profile">Profile</a>
+    {% if is_user %}
+        <a href="/laptop_form">Laptop Predict</a>
+        <a href="/car_form">Car Predict</a>
+        <a href="/lap_history">Laptop History</a>
+        <a href="/car_history">Car History</a>
+    {% elif is_admin %}
+        <a href="/all_users">All Users</a>
+        <a href="/lap_history">Laptop History</a>
+        <a href="/car_history">Car History</a>
+    {% endif %}
+    <a href="/logout">Logout</a>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+    &copy; 2025 PredictWise. All rights reserved.
+</div>
+
+</body>
+</html>

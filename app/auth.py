@@ -3,7 +3,7 @@ from fastapi.security import OAuth2PasswordBearer
 from jose import jwt, JWTError
 from sqlmodel import Session, select
 from app.database import engine
-from app.models import User
+from app.models import User, Admin
 from passlib.context import CryptContext
 from datetime import datetime, timedelta
 
@@ -34,21 +34,73 @@ def create_access_token(data: dict, expires_delta: timedelta | None = None) -> s
     to_encode.update({"exp": expire})
     return jwt.encode(to_encode, SECRET_KEY, algorithm=ALGORITHM)
 
-# ----------------- Get Current User -----------------
-def get_current_user(request: Request):
+# # ----------------- Get Current User -----------------
+# def get_current_user(request: Request):
+#     token = request.cookies.get(COOKIE_NAME)
+#     if not token:
+#         raise HTTPException(status_code=401, detail="Not authenticated")
+#     try:
+#         payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+#         email: str = payload.get("sub")
+#         if email is None:
+#             raise HTTPException(status_code=401, detail="Not authenticated")
+#     except JWTError:
+#         raise HTTPException(status_code=401, detail="Not authenticated")
+
+#     with Session(engine) as session:
+#         user = session.exec(select(User).where(User.email == email)).first()
+#         if user is None:
+#             raise HTTPException(status_code=401, detail="Not authenticated")
+#         return user
+    
+    
+# # ----------------- Get Current Admin -----------------
+# def get_current_admin(token: str = Depends(oauth2_scheme)) -> Admin:
+#     credentials_exception = HTTPException(
+#         status_code=401,
+#         detail="Could not validate credentials",
+#         headers={"WWW-Authenticate": "Bearer"},
+#     )
+#     try:
+#         payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+#         email: str = payload.get("sub")
+#         role: str = payload.get("role")
+#         if email is None or role != "admin":
+#             raise credentials_exception
+#     except JWTError:
+#         raise credentials_exception
+
+#     with Session(engine) as session:
+#         admin = session.exec(select(Admin).where(Admin.email == email)).first()
+#         if not admin:
+#             raise credentials_exception
+#         return admin
+
+
+from fastapi import Request
+
+def get_current_account(request: Request):
     token = request.cookies.get(COOKIE_NAME)
     if not token:
         raise HTTPException(status_code=401, detail="Not authenticated")
+
     try:
         payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
         email: str = payload.get("sub")
-        if email is None:
+        role: str = payload.get("role")
+        if email is None or role is None:
             raise HTTPException(status_code=401, detail="Not authenticated")
     except JWTError:
         raise HTTPException(status_code=401, detail="Not authenticated")
 
     with Session(engine) as session:
-        user = session.exec(select(User).where(User.email == email)).first()
-        if user is None:
+        if role == "admin":
+            account = session.exec(select(Admin).where(Admin.email == email)).first()
+        else:
+            account = session.exec(select(User).where(User.email == email)).first()
+
+        if not account:
             raise HTTPException(status_code=401, detail="Not authenticated")
-        return user
+
+        account.role = role
+        return account

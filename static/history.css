@@ -1,0 +1,122 @@
+/* ================= History Page Styles ================= */
+.history {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 80px 20px 60px 20px;
+}
+
+/* Headings */
+.history h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+/* Filter form styling */
+.history form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 10px;
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Labels and selects */
+.history label {
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.history select {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* Apply button */
+.history button {
+    background-color: #4CAF50;
+    border: 2px solid #388e3c;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.history button:hover {
+    background-color: #45a049;
+    border-color: #2e7d32;
+}
+
+/* Download links styled as buttons */
+.history p {
+    text-align: center;
+    margin: 15px 0;
+}
+
+.history p a {
+    display: inline-block;
+    margin: 0 5px;
+    padding: 8px 14px;
+    text-decoration: none;
+    color: white;
+    background-color: #4CAF50;
+    font-weight: bold;
+    border-radius: 12px;
+    border: 2px solid #388e3c;
+    transition: all 0.3s ease;
+}
+
+.history p a:hover {
+    background-color: #45a049;
+    border-color: #2e7d32;
+}
+
+/* Table styling */
+.history table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* Table header */
+.history th {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+/* Table cells */
+.history td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Alternate row colors */
+.history tr:nth-child(even) {
+    background-color: #f2f9f2;
+}
+
+.history tr:nth-child(odd) {
+    background-color: #e8f5e9;
+}
+
+/* Hover effect */
+.history tr:hover {
+    background-color: #c8e6c9;
+}

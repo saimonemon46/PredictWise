@@ -7,66 +7,93 @@ import pandas as pd
 import io
 from reportlab.platypus import SimpleDocTemplate, Table, TableStyle
 from reportlab.lib import colors
-from reportlab.lib.pagesizes import A4
-from app.utils.ml_model import lapData  # for dropdown options
+from reportlab.lib.pagesizes import A4, landscape
+from app.utils.ml_model import lapData
 from fastapi.templating import Jinja2Templates
-from app.auth import get_current_user
+from app.auth import get_current_account
 from app.models import User
+
 
 router = APIRouter()
 templates = Jinja2Templates(directory="templates")
 
-ALLOWED_SORT_COLUMNS = {"company", "type"}
 
-# ---------- Common data fetch ----------
-def fetch_lap_data(user_id: int, company: str | None, type_: str | None, sort_by: str | None, sort_dir: str | None):
-    query = "SELECT * FROM lap_data WHERE user_id = :user_id"
-    params = {"user_id": user_id}
+# Map query params to DB columns safely
+ALLOWED_SORT_COLUMNS = {
+    "company": "company",
+    "type": '"type"'  # quote type because it's reserved
+}
+
+
+def fetch_lap_data(user_id=None, company=None, type_=None, sort_by=None, sort_dir=None):
+    query = "SELECT * FROM lap_data WHERE 1=1"
+    params = {}
+
+    if user_id is not None:
+        query += " AND user_id = :user_id"
+        params["user_id"] = user_id
+
     if company:
         query += " AND company = :company"
         params["company"] = company
-    if type_:
-        query += " AND type = :type"
-        params["type"] = type_
 
-    if sort_by in ALLOWED_SORT_COLUMNS:
-        direction = "DESC" if sort_dir == "desc" else "ASC"
-        query += f" ORDER BY {sort_by} {direction}"
+    if type_:
+        query += ' AND "type" = :type_'  # quote because 'type' is reserved
+        params["type_"] = type_
+
+    if sort_by in {"company": "company", "type": '"type"'}:
+        db_col = {"company": "company", "type": '"type"'}[sort_by]
+        direction = "DESC" if (sort_dir or "").lower() == "desc" else "ASC"
+        query += f" ORDER BY {db_col} {direction}"
 
     with engine.begin() as conn:
-        df_db = pd.read_sql(text(query), conn, params=params)
-    return df_db
+        return pd.read_sql(text(query), conn, params=params)
 
-# ---------- Page ----------
+
+
+# ---------------------------
+# Laptop History Page
+# ---------------------------
 @router.get("/lap_history", response_class=HTMLResponse)
 def lap_history(
     request: Request,
-    current_user: User = Depends(get_current_user),
+    current_account: User = Depends(get_current_account),
     company: str | None = Query(None),
-    type_: str | None = Query(None),
+    type: str | None = Query(None),  # <-- match the HTML 'type'
     sort_by: str | None = Query(None),
     sort_dir: str | None = Query(None)
 ):
-    df_db = fetch_lap_data(current_user.id, company, type_, sort_by, sort_dir)
+    # Admin sees all; user sees only their own
+    user_id = None if current_account.role == "admin" else current_account.id
+    
+    is_admin = current_account.role == "admin"
+    is_user = current_account.role == "user"
+
+    df_db = fetch_lap_data(user_id=user_id, company=company, type_=type, sort_by=sort_by, sort_dir=sort_dir)
     rows = df_db.to_dict(orient="records")
+
     return templates.TemplateResponse("lap_history.html", {
         "request": request,
         "rows": rows,
         "count": len(rows),
         "companies": sorted(lapData['Company'].unique()),
-        "types": sorted(lapData['TypeName'].unique())
+        "types": sorted(lapData['TypeName'].unique()),
+        "query_params": dict(request.query_params),
+        "is_user": is_user
     })
+
 
 # ---------- CSV Export ----------
 @router.get("/lap_history/export/csv")
 def export_csv(
-    current_user: User = Depends(get_current_user),
+    current_account: User = Depends(get_current_account),
     company: str | None = None,
     type_: str | None = None,
     sort_by: str | None = None,
     sort_dir: str = "asc"
 ):
-    data = fetch_lap_data(current_user.id, company, type_, sort_by, sort_dir)
+    user_id = None if current_account.role == "admin" else current_account.id
+    data = fetch_lap_data(user_id, company, type_, sort_by, sort_dir)
 
     stream = io.BytesIO()
     data.to_csv(stream, index=False)
@@ -78,16 +105,18 @@ def export_csv(
         headers={"Content-Disposition": "attachment; filename=lap_history.csv"}
     )
 
+
 # ---------- Excel Export ----------
 @router.get("/lap_history/export/excel")
 def export_excel(
-    current_user: User = Depends(get_current_user),
+    current_account: User = Depends(get_current_account),
     company: str | None = None,
     type_: str | None = None,
     sort_by: str | None = None,
     sort_dir: str = "asc"
 ):
-    data = fetch_lap_data(current_user.id, company, type_, sort_by, sort_dir)
+    user_id = None if current_account.role == "admin" else current_account.id
+    data = fetch_lap_data(user_id, company, type_, sort_by, sort_dir)
 
     stream = io.BytesIO()
     with pd.ExcelWriter(stream, engine="openpyxl") as writer:
@@ -100,30 +129,34 @@ def export_excel(
         headers={"Content-Disposition": "attachment; filename=lap_history.xlsx"}
     )
 
+
 # ---------- PDF Export ----------
 @router.get("/lap_history/export/pdf")
 def export_pdf(
-    current_user: User = Depends(get_current_user),
+    current_account: User = Depends(get_current_account),
     company: str | None = None,
     type_: str | None = None,
     sort_by: str | None = None,
     sort_dir: str = "asc"
 ):
-    data = fetch_lap_data(current_user.id, company, type_, sort_by, sort_dir)
+    user_id = None if current_account.role == "admin" else current_account.id
+    data = fetch_lap_data(user_id, company, type_, sort_by, sort_dir)
 
     stream = io.BytesIO()
-    doc = SimpleDocTemplate(stream, pagesize=A4)
-
+    doc = SimpleDocTemplate(stream, pagesize=landscape(A4))
     table_data = [data.columns.tolist()] + data.values.tolist()
-    table = Table(table_data)
+
+    table = Table(table_data, repeatRows=1)
     style = TableStyle([
         ('BACKGROUND', (0,0), (-1,0), colors.HexColor("#4CAF50")),
         ('TEXTCOLOR', (0,0), (-1,0), colors.white),
         ('ALIGN', (0,0), (-1,-1), 'CENTER'),
         ('FONTNAME', (0,0), (-1,0), 'Helvetica-Bold'),
-        ('FONTSIZE', (0,0), (-1,0), 10),
+        ('FONTSIZE', (0,0), (-1,0), 9),
+        ('FONTSIZE', (0,1), (-1,-1), 8),
         ('BOTTOMPADDING', (0,0), (-1,0), 8),
         ('GRID', (0,0), (-1,-1), 0.5, colors.grey),
+        ('VALIGN', (0,0), (-1,-1), 'MIDDLE'),
     ])
     table.setStyle(style)
 

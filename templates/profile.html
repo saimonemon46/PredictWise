@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+    <style>
+        .profile-container {
+            max-width: 650px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+        }
+        .profile-container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+        .profile-info {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        .profile-info img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #4CAF50;
+        }
+        .profile-info p {
+            margin: 8px 0;
+            font-size: 16px;
+        }
+        .profile-form {
+            margin-top: 15px;
+        }
+        .profile-form label {
+            font-weight: bold;
+        }
+        .profile-form input {
+            width: 100%;
+            padding: 8px;
+            margin: 6px 0 12px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+        .profile-form button {
+            width: 100%;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .profile-form button:hover {
+            background: #45a049;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Include Topbar and Footer -->
+    {% include 'nav.html' %}
+    
+
+    <div class="profile-container">
+        <h2>{{ account.role | capitalize }} Profile</h2>
+
+        <!-- Show account info -->
+        <div class="profile-info">
+            <!-- <img src="{{ account.avatar_url or '/static/default_avatar.png' }}" alt="Avatar"> -->
+            <p><b>Name:</b> {{ account.name }}</p>
+            <p><b>Email:</b> {{ account.email }}</p>
+            <p><b>Role:</b> {{ account.role | capitalize }}</p>
+        </div>
+
+        <!-- Update Profile -->
+        <div class="section">
+            <h3>Update Profile</h3>
+            <form class="profile-form" method="post" action="/profile/update">
+                <label>Name:</label>
+                <input type="text" name="name" value="{{ account.name }}" required>
+                
+                <label>Email:</label>
+                <input type="email" name="email" value="{{ account.email }}" required>
+                
+                <button type="submit">Update Profile</button>
+            </form>
+        </div>
+
+        <!-- Update Password -->
+        <div class="section">
+            <h3>Change Password</h3>
+            <form class="profile-form" method="post" action="/profile/update_password">
+                <label>Current Password:</label>
+                <input type="password" name="current_password" required>
+
+                <label>New Password:</label>
+                <input type="password" name="new_password" required>
+
+                <label>Confirm New Password:</label>
+                <input type="password" name="confirm_password" required>
+
+                <button type="submit">Update Password</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Prediction History</title>
+
+     <link rel="stylesheet" href="/static/history.css">
+
+</head>
+<body>
+    <!-- Include Topbar and Footer -->
+    {% include 'nav.html' %}
+
+    <div class="history">
+        <h2>Car Prediction History ({{ count }} records)</h2>
+
+        <!-- Filter/Sort Form -->
+        <form method="get" action="/car_history">
+            <label>Fuel:</label>
+            <select name="fuel">
+                <option value="">All</option>
+                {% for f in fuels %}
+                    <option value="{{ f }}" {% if request.query_params.get('fuel') == f %}selected{% endif %}>{{ f }}</option>
+                {% endfor %}
+            </select>
+
+            <label>Seller Type:</label>
+            <select name="seller_type">
+                <option value="">All</option>
+                {% for s in seller_types %}
+                    <option value="{{ s }}" {% if request.query_params.get('seller_type') == s %}selected{% endif %}>{{ s }}</option>
+                {% endfor %}
+            </select>
+
+            <label>Transmission:</label>
+            <select name="transmission">
+                <option value="">All</option>
+                {% for t in transmissions %}
+                    <option value="{{ t }}" {% if request.query_params.get('transmission') == t %}selected{% endif %}>{{ t }}</option>
+                {% endfor %}
+            </select>
+
+            <label>Sort By:</label>
+            <select name="sort_by">
+                <option value="">--</option>
+                <option value="year" {% if request.query_params.get('sort_by') == 'year' %}selected{% endif %}>Year</option>
+                <option value="fuel" {% if request.query_params.get('sort_by') == 'fuel' %}selected{% endif %}>Fuel</option>
+                <option value="predicted_price" {% if request.query_params.get('sort_by') == 'predicted_price' %}selected{% endif %}>Predicted Price</option>
+            </select>
+
+            <select name="sort_dir">
+                <option value="asc" {% if request.query_params.get('sort_dir') == 'asc' %}selected{% endif %}>ASC</option>
+                <option value="desc" {% if request.query_params.get('sort_dir') == 'desc' %}selected{% endif %}>DESC</option>
+            </select>
+
+            <button type="submit">Apply</button>
+        </form>
+
+        <!-- Download links preserving filters -->
+        <p>
+
+            <a href="/car_history/export/csv?{{ query_params | urlencode }}">Download CSV</a> | 
+            <a href="/car_history/export/excel?{{ query_params | urlencode }}">Download Excel</a> | 
+            <a href="/car_history/export/pdf?{{ query_params | urlencode }}">Download PDF</a>
+
+
+        </p>
+
+        <!-- Data Table -->
+        <table>
+            <thead>
+                {% if rows %}
+                <tr>
+                    {% for col in rows[0].keys() %}
+                        <th>{{ col }}</th>
+                    {% endfor %}
+                </tr>
+                {% endif %}
+            </thead>
+            <tbody>
+                {% for row in rows %}
+                <tr>
+                    {% for v in row.values() %}
+                        <td>{{ v }}</td>
+                    {% endfor %}
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
