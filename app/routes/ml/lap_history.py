@@ -79,21 +79,22 @@ def lap_history(
         "companies": sorted(lapData['Company'].unique()),
         "types": sorted(lapData['TypeName'].unique()),
         "query_params": dict(request.query_params),
-        "is_user": is_user
+        "is_user": is_user,
+        "is_admin": is_admin
     })
-
 
 # ---------- CSV Export ----------
 @router.get("/lap_history/export/csv")
 def export_csv(
+    request: Request,
     current_account: User = Depends(get_current_account),
     company: str | None = None,
-    type_: str | None = None,
+    type: str | None = None,  # match the query param from UI
     sort_by: str | None = None,
     sort_dir: str = "asc"
 ):
     user_id = None if current_account.role == "admin" else current_account.id
-    data = fetch_lap_data(user_id, company, type_, sort_by, sort_dir)
+    data = fetch_lap_data(user_id=user_id, company=company, type_=type, sort_by=sort_by, sort_dir=sort_dir)
 
     stream = io.BytesIO()
     data.to_csv(stream, index=False)
@@ -102,21 +103,21 @@ def export_csv(
     return StreamingResponse(
         stream,
         media_type="text/csv",
-        headers={"Content-Disposition": "attachment; filename=lap_history.csv"}
+        headers={"Content-Disposition": f"attachment; filename=lap_history.csv"}
     )
-
 
 # ---------- Excel Export ----------
 @router.get("/lap_history/export/excel")
 def export_excel(
+    request: Request,
     current_account: User = Depends(get_current_account),
     company: str | None = None,
-    type_: str | None = None,
+    type: str | None = None,
     sort_by: str | None = None,
     sort_dir: str = "asc"
 ):
     user_id = None if current_account.role == "admin" else current_account.id
-    data = fetch_lap_data(user_id, company, type_, sort_by, sort_dir)
+    data = fetch_lap_data(user_id=user_id, company=company, type_=type, sort_by=sort_by, sort_dir=sort_dir)
 
     stream = io.BytesIO()
     with pd.ExcelWriter(stream, engine="openpyxl") as writer:
@@ -126,21 +127,21 @@ def export_excel(
     return StreamingResponse(
         stream,
         media_type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-        headers={"Content-Disposition": "attachment; filename=lap_history.xlsx"}
+        headers={"Content-Disposition": f"attachment; filename=lap_history.xlsx"}
     )
-
 
 # ---------- PDF Export ----------
 @router.get("/lap_history/export/pdf")
 def export_pdf(
+    request: Request,
     current_account: User = Depends(get_current_account),
     company: str | None = None,
-    type_: str | None = None,
+    type: str | None = None,
     sort_by: str | None = None,
     sort_dir: str = "asc"
 ):
     user_id = None if current_account.role == "admin" else current_account.id
-    data = fetch_lap_data(user_id, company, type_, sort_by, sort_dir)
+    data = fetch_lap_data(user_id=user_id, company=company, type_=type, sort_by=sort_by, sort_dir=sort_dir)
 
     stream = io.BytesIO()
     doc = SimpleDocTemplate(stream, pagesize=landscape(A4))
@@ -166,5 +167,5 @@ def export_pdf(
     return StreamingResponse(
         stream,
         media_type="application/pdf",
-        headers={"Content-Disposition": "attachment; filename=lap_history.pdf"}
+        headers={"Content-Disposition": f"attachment; filename=lap_history.pdf"}
     )

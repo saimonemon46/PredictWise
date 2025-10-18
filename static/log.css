@@ -1,0 +1,126 @@
+/* General background */
+body {
+    height: 100vh;
+     background: linear-gradient(135deg, rgba(10,10,40,0.9), rgba(0, 0, 0, 0.8)),
+                url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80") no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #faf4f4;
+    position: relative;
+}
+
+/* Overlay */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 10, 10, 0.5);
+    z-index: 1;
+}
+
+/* Form container */
+.form-container {
+    position: relative;
+    z-index: 2;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    padding: 2.5rem 3rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    width: 350px;
+    text-align: center;
+}
+
+/* Title */
+.form-container h1 {
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #00eaff;
+}
+
+/* Labels and Inputs */
+.form-container label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container input[type="password"],
+.form-container select {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    background: rgba(0, 0, 0, 0.15);
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+/* Darker background for selected option */
+.form-container select option:checked {
+    background-color: rgb(190, 188, 188); /* darker background */
+    color: #131212;
+}
+
+.form-container input::placeholder {
+    color: #ffffff;
+}
+
+/* Buttons */
+.btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 50px;
+    border: none;
+    background: #00eaff;
+    color: #111;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: #00bcd4;
+    transform: translateY(-2px);
+}
+
+/* Sign Up button style */
+.signup-btn {
+    background: transparent;
+    border: 2px solid #00eaff;
+    color: #fff;
+}
+
+.signup-btn:hover {
+    background: #00eaff;
+    color: #111;
+}
+
+/* Sign up text link */
+.signup-text {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    opacity: 0.85;
+}
+
+.signup-text a {
+    color: #00eaff;
+    text-decoration: none;
+}
+
+.signup-text a:hover {
+    text-decoration: underline;
+}

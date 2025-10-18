@@ -66,7 +66,7 @@ def update_profile(
     db.refresh(current_account)
 
     # Redirect based on role
-    return RedirectResponse("/dashboard", status_code=303)
+    return RedirectResponse("/login", status_code=303)
 
 
 #### Update password ######
@@ -147,10 +147,3 @@ def remove_user(user_id: int, current_account: User = Depends(get_current_accoun
 
 
 
-## Logout #####
-
-@router.get("/logout")
-def logout():
-    response = RedirectResponse(url="/login", status_code=303)
-    response.delete_cookie(key="access_token")
-    return response

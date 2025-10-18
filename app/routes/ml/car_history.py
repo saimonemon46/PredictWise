@@ -1,4 +1,4 @@
-# Routes/car_history.py
+# routes/car_history.py
 from fastapi import APIRouter, Request, Query, Depends
 from fastapi.responses import StreamingResponse, HTMLResponse
 from sqlalchemy import text
@@ -8,29 +8,28 @@ import io
 from reportlab.platypus import SimpleDocTemplate, Table, TableStyle
 from reportlab.lib import colors
 from reportlab.lib.pagesizes import A4, landscape
-from app.utils.ml_model import carData  # for dropdown options
 from fastapi.templating import Jinja2Templates
 from app.auth import get_current_account
 from app.models import User
+from app.utils.ml_model import carData  # For dropdown options
 
 router = APIRouter()
 templates = Jinja2Templates(directory="templates")
 
-# Allowed columns for sorting to prevent SQL injection
 ALLOWED_SORT_COLUMNS = {"year", "fuel", "transmission", "predicted_price", "seller_type"}
 
 
-# ---------- Common data fetch ----------
-
+# -------------------------------
+# Fetch filtered data from DB
+# -------------------------------
 def fetch_car_data(
     current_account: User,
-    transmission: str | None,
-    fuel: str | None,
-    seller_type: str | None,
-    sort_by: str | None,
-    sort_dir: str | None
+    transmission: str | None = None,
+    fuel: str | None = None,
+    seller_type: str | None = None,
+    sort_by: str | None = None,
+    sort_dir: str | None = "asc"
 ):
-    # If admin, user_id = None (no filter); else filter by current user
     user_id = None if current_account.role == "admin" else current_account.id
 
     query = "SELECT * FROM car_data WHERE 1=1"
@@ -39,15 +38,12 @@ def fetch_car_data(
     if user_id is not None:
         query += " AND user_id = :user_id"
         params["user_id"] = user_id
-
     if transmission:
         query += " AND transmission = :transmission"
         params["transmission"] = transmission
-
     if fuel:
         query += " AND fuel = :fuel"
         params["fuel"] = fuel
-
     if seller_type:
         query += " AND seller_type = :seller_type"
         params["seller_type"] = seller_type
@@ -58,10 +54,13 @@ def fetch_car_data(
 
     with engine.begin() as conn:
         df_db = pd.read_sql(text(query), conn, params=params)
+
     return df_db
 
 
-# ---------- Page ----------
+# -------------------------------
+# Car History Page
+# -------------------------------
 @router.get("/car_history", response_class=HTMLResponse)
 def car_history(
     request: Request,
@@ -72,13 +71,8 @@ def car_history(
     sort_by: str | None = Query(None),
     sort_dir: str | None = Query(None)
 ):
-    # Fetch data
     df_db = fetch_car_data(current_account, transmission, fuel, seller_type, sort_by, sort_dir)
     rows = df_db.to_dict(orient="records")
-
-    # Track role
-    is_admin = current_account.role == "admin"
-    is_user = current_account.role == "user"
 
     return templates.TemplateResponse("car_history.html", {
         "request": request,
@@ -87,14 +81,15 @@ def car_history(
         "fuels": sorted(carData['fuel'].unique()),
         "transmissions": sorted(carData['transmission'].unique()),
         "seller_types": sorted(carData['seller_type'].unique()),
-        "account": current_account,  # pass the logged-in user/admin
-        "is_admin": is_admin,
-        "is_user": is_user
+        "query_params": dict(request.query_params),
+        "is_user": current_account.role == "user",
+        "is_admin": current_account.role == "admin"
     })
 
 
-
-# ---------- Exports (CSV, Excel, PDF) ----------
+# -------------------------------
+# Export CSV
+# -------------------------------
 @router.get("/car_history/export/csv")
 def export_csv(
     current_account: User = Depends(get_current_account),
@@ -108,12 +103,17 @@ def export_csv(
     stream = io.BytesIO()
     data.to_csv(stream, index=False)
     stream.seek(0)
+
     return StreamingResponse(
         stream,
         media_type="text/csv",
         headers={"Content-Disposition": "attachment; filename=car_history.csv"}
     )
 
+
+# -------------------------------
+# Export Excel
+# -------------------------------
 @router.get("/car_history/export/excel")
 def export_excel(
     current_account: User = Depends(get_current_account),
@@ -128,12 +128,17 @@ def export_excel(
     with pd.ExcelWriter(stream, engine="openpyxl") as writer:
         data.to_excel(writer, index=False, sheet_name="History")
     stream.seek(0)
+
     return StreamingResponse(
         stream,
         media_type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
         headers={"Content-Disposition": "attachment; filename=car_history.xlsx"}
     )
 
+
+# -------------------------------
+# Export PDF
+# -------------------------------
 @router.get("/car_history/export/pdf")
 def export_pdf(
     current_account: User = Depends(get_current_account),
@@ -144,9 +149,11 @@ def export_pdf(
     sort_dir: str = "asc"
 ):
     data = fetch_car_data(current_account, transmission, fuel, seller_type, sort_by, sort_dir)
+
     stream = io.BytesIO()
     doc = SimpleDocTemplate(stream, pagesize=landscape(A4))
     table_data = [data.columns.tolist()] + data.values.tolist()
+
     table = Table(table_data, repeatRows=1)
     style = TableStyle([
         ('BACKGROUND', (0,0), (-1,0), colors.HexColor("#4CAF50")),
@@ -162,6 +169,7 @@ def export_pdf(
     table.setStyle(style)
     doc.build([table])
     stream.seek(0)
+
     return StreamingResponse(
         stream,
         media_type="application/pdf",

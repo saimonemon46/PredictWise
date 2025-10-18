@@ -1,0 +1,97 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Full-screen gradient background with image overlay */
+body {
+    height: 100vh;
+     background: linear-gradient(135deg, rgba(10,10,40,0.9), rgba(0, 0, 0, 0.8)),
+                url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80") no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    position: relative;
+}
+
+/* Dark overlay for better text readability */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 10, 10, 0.5);
+    z-index: 1;
+}
+
+/* Centered container */
+.container {
+    text-align: center;
+    z-index: 2;
+    padding: 2rem 3rem;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Title */
+.container h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+.container h1 span {
+    color: #00eaff;
+}
+
+/* Tagline */
+.tagline {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    opacity: 0.85;
+}
+
+/* Buttons */
+.options {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.btn {
+    padding: 12px 28px;
+    font-size: 1rem;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+/* Different styles for login vs signup */
+.login-btn {
+    background: #00eaff;
+    color: #111;
+}
+.login-btn:hover {
+    background: #00bcd4;
+    transform: translateY(-2px);
+}
+
+.signup-btn {
+    background: transparent;
+    border: 2px solid #00eaff;
+    color: #fff;
+}
+.signup-btn:hover {
+    background: #00eaff;
+    color: #111;
+    transform: translateY(-2px);
+}

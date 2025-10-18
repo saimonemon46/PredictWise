@@ -1,37 +1,45 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Dashboard</title>
-    <style>
-        body { font-family: Arial, sans-serif; background:#f7f7f7; margin:0; padding:0; }
-        .dashboard-container { max-width:800px; margin:50px auto; background:white; padding:40px; border-radius:12px; box-shadow:0 4px 8px rgba(0,0,0,0.1); text-align:center; }
-        button { margin:10px; padding:15px 25px; font-size:16px; border:none; border-radius:8px; cursor:pointer; background:#4CAF50; color:white; transition:0.3s; }
-        button:hover { background:#45a049; }
-    </style>
+    <meta charset="UTF-8">
+    <title>Dashboard - PredictWise</title>
+    <link rel="stylesheet" href="/static/dash.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
+    <div class="overlay"></div>
+
+<!-- Top Section -->
+<div class="top-section">
+    <h1 class="welcome-text">Welcome, {{ account.name }}!</h1>
+    <p class="role-text">Role: {{ account.role | capitalize }}</p>
+</div>
+
+
+
+    <!-- Dashboard Cards -->
     <div class="dashboard-container">
-        <h1>Welcome to PredictWise, {{ account.name }}!</h1>
-        <p>Role: {{ account.role|capitalize }}</p>
-
-        <!-- User options -->
         {% if is_user %}
-            <button onclick="window.location.href='/profile'">Profile</button>
-            <button onclick="window.location.href='/laptop_form'">Laptop Predict</button>
-            <button onclick="window.location.href='/car_form'">Car Predict</button>
-            <button onclick="window.location.href='/lap_history'">Laptop History</button>
-            <button onclick="window.location.href='/car_history'">Car History</button>
-            <button onclick="window.location.href='/logout'">Logout</button>
-        {% endif %}
-
-        <!-- Admin options -->
-        {% if is_admin %}
-            <button onclick="window.location.href='/profile'">Profile</button>
-            <button onclick="window.location.href='/all_users'">All Users</button>
-            <button onclick="window.location.href='/lap_history'">Laptop History</button>
-            <button onclick="window.location.href='/car_history'">Car History</button>
-            <button onclick="window.location.href='/logout'">Logout</button>
+            <div class="card"><h2>Profile</h2><button onclick="window.location.href='/profile'">Open</button></div>
+            <div class="card"><h2>Chat</h2><button onclick="window.location.href='/chat'">Chat</button></div>
+            <div class="card"><h2>Laptop Predict</h2><button onclick="window.location.href='/laptop_form'">Predict</button></div>
+            <div class="card"><h2>Car Predict</h2><button onclick="window.location.href='/car_form'">Predict</button></div>
+            <div class="card"><h2>Laptop History</h2><button onclick="window.location.href='/lap_history'">View</button></div>
+            <div class="card"><h2>Car History</h2><button onclick="window.location.href='/car_history'">View</button></div>
+            <div class="card logout-card"><h2>Logout</h2><button onclick="window.location.href='/logout'">Logout</button></div>
+        {% elif is_admin %}
+            <div class="card"><h2>Profile</h2><button onclick="window.location.href='/profile'">Open</button></div>
+            <div class="card"><h2>All Users</h2><button onclick="window.location.href='/all_users'">View</button></div>
+            <div class="card"><h2>Laptop History</h2><button onclick="window.location.href='/lap_history'">View</button></div>
+            <div class="card"><h2>Car History</h2><button onclick="window.location.href='/car_history'">View</button></div>
+            <div class="card logout-card"><h2>Logout</h2><button onclick="window.location.href='/logout'">Logout</button></div>
         {% endif %}
     </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        &copy; 2025 PredictWise. All rights reserved.
+    </div>
+
 </body>
 </html>

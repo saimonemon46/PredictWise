@@ -1,0 +1,144 @@
+/* Reset */
+
+
+body {
+    min-height: 100vh;
+     background: linear-gradient(135deg, rgba(10,10,40,0.9), rgba(0, 0, 0, 0.8)),
+                url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80") no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    color: #fff;
+    position: relative;
+}
+
+/* Profile Container */
+.profile-container {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 700px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+
+    /* Space from top navbar and bottom footer */
+    margin: 100px 0 100px 0; /* 100px from top, 100px from bottom */
+}
+
+
+/* Overlay */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(10,10,10,0.5);
+    z-index: 1;
+}
+
+/* Profile Container */
+.profile-container {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 700px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+/* Titles */
+.profile-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 2rem;
+    color: #00eaff;
+}
+
+.section h3 {
+    color: #00eaff;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+/* Profile Info */
+.profile-info {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile-info p {
+    margin: 8px 0;
+    font-size: 1rem;
+    color: #fff;
+}
+
+/* Forms */
+.profile-form label {
+    display: block;
+    font-weight: 600;
+    margin: 10px 0 5px 0;
+}
+
+.profile-form input {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    background: rgba(255,255,255,0.15);
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+.profile-form input::placeholder {
+    color: #ddd;
+}
+
+.profile-form input:focus {
+    background: rgba(255,255,255,0.25);
+    box-shadow: 0 0 12px #00eaff;
+}
+
+/* Buttons */
+.btn {
+    width: 100%;
+    padding: 12px;
+    border-radius: 50px;
+    border: none;
+    background: #00eaff;
+    color: #111;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: #00bcd4;
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .profile-container {
+        padding: 20px;
+    }
+
+    .profile-container h2 {
+        font-size: 1.8rem;
+    }
+
+    .section h3 {
+        font-size: 1.1rem;
+    }
+}

@@ -1,23 +1,30 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Login</title>
-    <link rel="stylesheet" href="/static/login_page.css">
+    <meta charset="UTF-8">
+    <title>Login - PredictWise</title>
+    <link rel="stylesheet" href="/static/log.css">
 </head>
 <body>
+    <div class="overlay"></div>
     <div class="form-container">
         <h1>Login</h1>
         <form method="post" action="/login">
-        Email: <input type="email" name="email"><br>
-        Password: <input type="password" name="password"><br>
-        Role:
-        <select name="role">
-            <option value="user">User</option>
-            <option value="admin">Admin</option>
-        </select><br>
-        <input type="submit" value="Login">
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" placeholder="Enter your email" required>
+
+            <label for="password">Password</label>
+            <input type="password" name="password" id="password" placeholder="Enter your password" required>
+
+            <label for="role">Role</label>
+            <select name="role" id="role">
+                <option value="user">User</option>
+                <option value="admin">Admin</option>
+            </select>
+
+            <input type="submit" value="Login" class="btn login-btn">
         </form>
-        <p>Don't have an account? <a href="/signup">Sign Up</a></p>
+        <p class="signup-text">Don't have an account? <a href="/signup">Sign Up</a></p>
     </div>
 </body>
 </html>

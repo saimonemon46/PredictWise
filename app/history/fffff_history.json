@@ -1,0 +1,18 @@
+[
+    {
+        "question": "suggest me a laptop under 100k",
+        "context": [],
+        "recommendations": [
+            "Based on your request, here are four laptop recommendations under 100,000 INR:",
+            "**Recommendation 1:** Lenovo IdeaPad 330S (\u20b964,990)",
+            "The Lenovo IdeaPad 330S is a slim and lightweight laptop that packs a punch. It features an Intel Core i3 processor, 8GB of RAM, and a 256GB SSD. Its 14-inch Full HD display is perfect for watching movies or working on documents. Plus, its battery life lasts up to 8 hours.",
+            "**Recommendation 2:** Acer Aspire 5 (\u20b969,990)",
+            "The Acer Aspire 5 is a great all-around laptop that offers good performance and value. It comes with an Intel Core i3 processor, 6GB of RAM, and a 256GB SSD. Its 15.6-inch Full HD display is perfect for gaming or watching movies. Additionally, its battery life lasts up to 8 hours.",
+            "**Recommendation 3:** HP Envy x360 (\u20b974,990)",
+            "The HP Envy x360 is a convertible laptop that offers flexibility and performance. It features an AMD Ryzen 5 processor, 8GB of RAM, and a 256GB SSD. Its 15.6-inch Full HD display can be adjusted to multiple modes, including tent mode and tablet mode. Plus, its battery life lasts up to 14 hours.",
+            "**Recommendation 4:** Asus Vivobook X512FA (\u20b994,990)",
+            "The Asus Vivobook X512FA is a budget-friendly laptop that offers good performance and features. It comes with an Intel Core i3 processor, 8GB of RAM, and a 256GB SSD. Its 15.6-inch Full HD display is perfect for gaming or watching movies. Additionally, its battery life lasts up to 8 hours.",
+            "Each of these laptops offers great value for the price and can handle everyday tasks with ease."
+        ]
+    }
+]
